@@ -82,7 +82,7 @@ export function SearchPage() {
       {res.error && <p className="text-red-300">{(res.error as Error).message}</p>}
       {d && (
         <>
-          <p className="text-sm text-zinc-400" aria-live="polite">{d.total.toLocaleString()} results{d.center ? ` within ${d.radius_mi} mi of ${d.center.kind === "coords" ? "your location" : d.center.label}` : ""}</p>
+          <p className={`text-sm text-zinc-400 ${d.notice?.startsWith("No confirmed") ? "hidden" : ""}`} aria-live="polite">{d.total.toLocaleString()} results{d.center ? ` within ${d.radius_mi} mi of ${d.center.kind === "coords" ? "your location" : d.center.label}` : ""}</p>
           {d.notice && <p className="card p-4 text-zinc-300">{d.notice}</p>}
           <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
             <div className="space-y-3 lg:max-h-[640px] lg:overflow-auto lg:pr-1 scroll-thin">
