@@ -10,7 +10,7 @@ primary_region = 'ord'
   dockerfile = 'Dockerfile'
 
 [env]
-  SITE_URL = 'https://recordcrawl.com'
+  SITE_URL = 'https://recordcrawl.cloud'
 
 [http_service]
   internal_port = 8080
