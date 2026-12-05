@@ -19,6 +19,24 @@
   source: seed
   source_url: https://www.recordriots.com/cleveland-west-oh/
   zip: '44070'
+- name: Sioux City Record Show
+  start_date: '2026-12-05'
+  end_date: '2026-12-05'
+  city: Sioux City
+  state: IA
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/events/
+  series_id: midwest-music-marketplace-sioux-city
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Hard Rock Hotel & Casino Sioux City
+  address: 111 Third Street
+  admission: Free
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/events/
+  zip: '51101'
 - name: Record Riot (Plainville)
   start_date: '2026-12-06'
   end_date: '2026-12-06'
@@ -124,6 +142,41 @@
   source: seed
   source_url: https://www.recordriots.com/toledo-oh/
   zip: '43608'
+- name: District 142 Music Market
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Wyandotte
+  state: MI
+  categories:
+  - vinyl
+  url: https://360eventproductions.com/events/district-142-music-market/
+  series_id: district-142-music-market
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: District 142
+  address: 142 Maple St
+  zip: '48192'
+  organizer: 360 Event Productions LLC
+  source: seed
+  source_url: https://360eventproductions.com/events/district-142-music-market/
+- name: DuPage Record Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Downers Grove
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/events/
+  series_id: midwest-music-marketplace-downers-grove
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: American Legion Post 80
+  address: 4000 Saratoga Avenue
+  zip: '60515'
+  admission: $3
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/events/
 - name: The Westchester Record Riot
   start_date: '2026-12-13'
   end_date: '2026-12-13'
@@ -143,6 +196,25 @@
   admission: $5; early $10 at 11 AM; 12 noon-5 PM
   source: seed
   source_url: https://www.recordriots.com/elmsford-ny/
+- name: Milwaukee Record Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Brookfield
+  state: WI
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/events/
+  series_id: midwest-music-marketplace-milwaukee
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Sheraton Milwaukee Brookfield
+  address: 375 S Moorland Rd
+  admission: $3
+  table_count: 40
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/events/
+  zip: '53008'
 - name: Harrisonburg Record Riot (Holiday Expo)
   start_date: '2026-12-19'
   end_date: '2026-12-19'
@@ -443,6 +515,25 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/richmond-va/
+- name: Mid Tennessee Winter Record Fair
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Spring Hill
+  state: TN
+  categories:
+  - vinyl
+  url: https://nashvillerecordconvention.com/
+  series_id: mid-tennessee-record-fair
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: UAW Local 1853 Union Hall
+  address: 125 Stephen P. Yokich Pkwy
+  admission: $10 early bird (9 AM); $5 general (10 AM)
+  table_count: 75
+  organizer: Rock-A-Rolla Records
+  source: seed
+  source_url: https://nashvillerecordconvention.com/
+  zip: '37174'
 - name: Fredericksburg Record Riot
   start_date: '2027-01-17'
   end_date: '2027-01-17'
@@ -1350,6 +1441,24 @@
   admission: $5 cash; early bird $10 from 9am
   organizer: Music Expos
   table_count: 40
+- name: Orlando Record & CD Show
+  start_date: '2027-06-27'
+  end_date: '2027-06-27'
+  city: Orlando
+  state: FL
+  categories:
+  - vinyl
+  - cds
+  url: https://orlandorecordshow.com/shows/
+  series_id: orlando-record-cd-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Central Florida Fairgrounds
+  admission: $10 early entry (7 AM); $5 general (10 AM); closes 4 PM
+  organizer: Matt and Jeff's Records
+  source: seed
+  source_url: https://orlandorecordshow.com/shows/
+  zip: '32812'
 - name: Nashville Record Convention
   start_date: '2027-07-09'
   end_date: '2027-07-10'
@@ -1572,6 +1681,24 @@
   event_type: show
   venue: Central Florida Fairgrounds
   organizer: Matt and Jeff's Records
+  zip: '32812'
+- name: Orlando Record & CD Show
+  start_date: '2027-10-31'
+  end_date: '2027-10-31'
+  city: Orlando
+  state: FL
+  categories:
+  - vinyl
+  - cds
+  url: https://orlandorecordshow.com/shows/
+  series_id: orlando-record-cd-show
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Central Florida Fairgrounds
+  admission: $10 early entry (7 AM); $5 general (10 AM); closes 4 PM
+  organizer: Matt and Jeff's Records
+  source: seed
+  source_url: https://orlandorecordshow.com/shows/
   zip: '32812'
 - name: Glass City Record Show
   start_date: '2027-11-07'
