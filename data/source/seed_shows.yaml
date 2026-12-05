@@ -111,6 +111,40 @@
   organizer: 360 Event Productions LLC
   source: seed
   source_url: https://360eventproductions.com/events/district-142-music-market/
+- name: South Bend Record Show
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: South Bend
+  state: IN
+  zip: '46637'
+  venue: Gillespie Conference Center at Hilton Garden Inn
+  organizer: FTR Vinyl
+  categories: &id003
+  - vinyl
+  url: https://ftrvinyl.com/southbend/
+  series_id: south-bend-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ftrvinyl.com/southbend/
+  admission: $2; early $7 (9-11 AM)
+- name: PCC Flea Market Record Swap
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Pasadena
+  state: CA
+  zip: '91106'
+  venue: Pasadena City College, Lot 4 parking structure
+  organizer: Pasadena City College Flea Market
+  categories:
+  - vinyl
+  url: https://pasadena.edu/community/flea-market/vinyl-records.php
+  series_id: pcc-flea-market-record-swap
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-fairs-december-2026/
+  admission: Free
 - name: DuPage Record Show
   start_date: '2026-12-12'
   end_date: '2026-12-12'
@@ -145,6 +179,24 @@
   source: listing
   source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
   zip: '28204'
+- name: Second Saturday Record & CD Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: &id002
+  - vinyl
+  - cds
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: The Westchester Record Riot
   start_date: '2026-12-13'
   end_date: '2026-12-13'
@@ -235,6 +287,25 @@
   source: listing
   source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
   zip: '27608'
+- name: Pennsylvania Music Expo
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: East Petersburg
+  state: PA
+  zip: '17520'
+  venue: Spooky Nook Sports Lanco
+  organizer: Pennsylvania Record Collectors
+  categories:
+  - vinyl
+  - cds
+  - memorabilia
+  url: https://www.recordcollectors.org/
+  series_id: pennsylvania-music-expo
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-fairs-december-2026/
+  admission: Free
 - name: The Harrisonburg Record Riot (Holiday Expo)
   start_date: '2026-12-19'
   end_date: '2026-12-19'
@@ -289,6 +360,23 @@
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
   admission: Free
+- name: Westchester Record & CD Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Tarrytown
+  state: NY
+  zip: '10591'
+  venue: The Westchester Marriott
+  organizer: Shows & Expos
+  categories: &id004
+  - vinyl
+  - cds
+  url: http://www.showsandexpos.com/
+  series_id: westchester-record-cd-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
 - name: The Buffalo Record Riot (Holiday Special)
   start_date: '2027-01-02'
   end_date: '2027-01-02'
@@ -441,6 +529,22 @@
   table_count: 65
   source_url: https://recordshowsofamerica.com/
   zip: '32202'
+- name: Second Saturday Record & CD Show
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Clark Record Riot
   start_date: '2027-01-10'
   end_date: '2027-01-10'
@@ -573,6 +677,23 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/fredericksburg-va/
+- name: Long Island Music Lover's Faire
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Massapequa
+  state: NY
+  zip: '11758'
+  venue: American Legion Post 1066
+  organizer: Shows & Expos
+  categories: &id005
+  - vinyl
+  - cds
+  url: http://www.showsandexpos.com/
+  series_id: long-island-music-lovers-faire
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: The Fairfax Record Riot (MLK Day Special)
   start_date: '2027-01-18'
   end_date: '2027-01-18'
@@ -850,6 +971,22 @@
   admission: $5; early $15 at 11 AM; 12 noon-5 PM
   source: seed
   source_url: https://www.recordriots.com/reading-pa/
+- name: South Bend Record Show
+  start_date: '2027-02-07'
+  end_date: '2027-02-07'
+  city: South Bend
+  state: IN
+  zip: '46637'
+  venue: Gillespie Conference Center at Hilton Garden Inn
+  organizer: FTR Vinyl
+  categories: *id003
+  url: https://ftrvinyl.com/southbend/
+  series_id: south-bend-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ftrvinyl.com/southbend/
+  admission: $2; early $7 (9-11 AM)
 - name: Vinyl Bowl (Music Expos)
   start_date: '2027-02-13'
   end_date: '2027-02-13'
@@ -887,6 +1024,22 @@
   admission: Free; 12 noon-6 PM
   source: seed
   source_url: https://www.recordriots.com/jersey-city-nj-pet-shop-bar/
+- name: Second Saturday Record & CD Show
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Glass City Record Show
   start_date: '2027-02-14'
   end_date: '2027-02-14'
@@ -941,6 +1094,25 @@
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
   zip: '60502'
+- name: Virginia Music Collectors Show
+  start_date: '2027-02-20'
+  end_date: '2027-02-20'
+  city: Salem
+  state: VA
+  zip: '24153'
+  venue: Baymont Inn
+  organizer: Greg Neal Shows
+  categories: &id006
+  - vinyl
+  - cds
+  - memorabilia
+  url: https://www.facebook.com/GregNealShows
+  series_id: virginia-music-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  admission: $2
 - name: The Bel Air Record Riot
   start_date: '2027-02-21'
   end_date: '2027-02-21'
@@ -1031,6 +1203,57 @@
   source: listing
   source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
   zip: '27012'
+- name: Westchester Record & CD Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Tarrytown
+  state: NY
+  zip: '10591'
+  venue: The Westchester Marriott
+  organizer: Shows & Expos
+  categories: *id004
+  url: http://www.showsandexpos.com/
+  series_id: westchester-record-cd-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+- name: Fort Lauderdale Record & CD Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Fort Lauderdale
+  state: FL
+  zip: '33312'
+  venue: Rodeway Inn
+  categories:
+  - vinyl
+  - cds
+  url: https://www.recordshowmania.com/
+  series_id: fort-lauderdale-record-cd-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  admission: $5; early $10 (8 AM)
+- name: SPIN Kentuckiana Record Show
+  start_date: '2027-02-27'
+  end_date: '2027-02-27'
+  city: Louisville
+  state: KY
+  zip: '40204'
+  venue: Germantown Gables
+  organizer: Fleur de Flea
+  categories:
+  - vinyl
+  - cds
+  - memorabilia
+  url: https://www.thefleurdeflea.com/index.php/special-events/spin
+  series_id: spin-louisville-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.thefleurdeflea.com/index.php/special-events/spin
+  admission: $5
 - name: Warren Record Show
   start_date: '2027-02-28'
   end_date: '2027-02-28'
@@ -1068,6 +1291,40 @@
   zip: '48151'
   admission: $3 from 10 AM; early $15 (8 AM)
   table_count: 62
+- name: The Montclair Record Riot
+  start_date: '2027-03-06'
+  end_date: '2027-03-07'
+  city: Montclair
+  state: NJ
+  zip: '07042'
+  venue: Montclair Flea
+  organizer: Record Riots
+  categories: &id007
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: montclair-record-riot
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+- name: Port Townsend Record Show
+  start_date: '2027-03-06'
+  end_date: '2027-03-06'
+  city: Port Townsend
+  state: WA
+  zip: '98368'
+  venue: American Legion Hall
+  organizer: KPTZ
+  categories:
+  - vinyl
+  - cds
+  - memorabilia
+  url: https://www.recordshowmania.com/
+  series_id: port-townsend-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: Colorado Springs Record Show
   start_date: '2027-03-13'
   end_date: '2027-03-13'
@@ -1196,6 +1453,22 @@
   source: listing
   source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
   zip: '27893'
+- name: Second Saturday Record & CD Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Fort Wayne Record Show
   start_date: '2027-03-14'
   end_date: '2027-03-14'
@@ -1340,6 +1613,21 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/cleveland/
+- name: Long Island Music Lover's Faire
+  start_date: '2027-03-21'
+  end_date: '2027-03-21'
+  city: Massapequa
+  state: NY
+  zip: '11758'
+  venue: American Legion Post 1066
+  organizer: Shows & Expos
+  categories: *id005
+  url: http://www.showsandexpos.com/
+  series_id: long-island-music-lovers-faire
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: Bloomington Music Expo
   start_date: '2027-04-03'
   end_date: '2027-04-03'
@@ -1377,6 +1665,36 @@
   admission: Free; 9 AM-5 PM
   source: seed
   source_url: https://www.recordriots.com/jersey-city-nj/
+- name: South Bend Record Show
+  start_date: '2027-04-04'
+  end_date: '2027-04-04'
+  city: South Bend
+  state: IN
+  zip: '46637'
+  venue: Gillespie Conference Center at Hilton Garden Inn
+  organizer: FTR Vinyl
+  categories: *id003
+  url: https://ftrvinyl.com/southbend/
+  series_id: south-bend-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ftrvinyl.com/southbend/
+  admission: $2; early $7 (9-11 AM)
+- name: Wax on the Kaw
+  start_date: '2027-04-09'
+  end_date: '2027-04-10'
+  city: Lawrence
+  state: KS
+  zip: '66044'
+  categories:
+  - vinyl
+  url: https://www.recordshowmania.com/
+  series_id: wax-on-the-kaw
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: Williamsburg Record Riot
   start_date: '2027-04-10'
   end_date: '2027-04-10'
@@ -1427,6 +1745,22 @@
   source: listing
   source_url: https://recordshowsofamerica.com/latest-show-updates/
   zip: '28451'
+- name: Second Saturday Record & CD Show
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Evansville Record Show
   start_date: '2027-04-11'
   end_date: '2027-04-11'
@@ -1551,6 +1885,20 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
   admission: $2 from 10 AM; early $5 (8 AM)
+- name: Gladstone Record Fair
+  start_date: '2027-04-23'
+  end_date: '2027-04-24'
+  city: Gladstone
+  state: MO
+  zip: '64118'
+  categories:
+  - vinyl
+  url: https://www.recordshowmania.com/
+  series_id: gladstone-record-fair
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: Roundhouse Record Show
   start_date: '2027-04-24'
   end_date: '2027-04-24'
@@ -1568,6 +1916,22 @@
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
   zip: '60502'
+- name: Virginia Music Collectors Show
+  start_date: '2027-04-24'
+  end_date: '2027-04-24'
+  city: Salem
+  state: VA
+  zip: '24153'
+  venue: Baymont Inn
+  organizer: Greg Neal Shows
+  categories: *id006
+  url: https://www.facebook.com/GregNealShows
+  series_id: virginia-music-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  admission: $2
 - name: Warren Record Show
   start_date: '2027-04-25'
   end_date: '2027-04-25'
@@ -1602,6 +1966,40 @@
   organizer: Midwest Music Marketplace
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+- name: East Tennessee Music Collectors Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Johnson City
+  state: TN
+  zip: '37601'
+  venue: Double Tree-Hilton
+  organizer: Greg Neal Shows
+  categories:
+  - vinyl
+  - cds
+  - memorabilia
+  url: https://www.facebook.com/GregNealShows
+  series_id: east-tennessee-music-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  admission: $2
+- name: Westchester Record & CD Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Tarrytown
+  state: NY
+  zip: '10591'
+  venue: The Westchester Marriott
+  organizer: Shows & Expos
+  categories: *id004
+  url: http://www.showsandexpos.com/
+  series_id: westchester-record-cd-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
 - name: The South Street Record Riot (Spring Fest)
   start_date: '2027-05-01'
   end_date: '2027-05-01'
@@ -1676,6 +2074,22 @@
   table_count: 65
   source_url: https://recordshowsofamerica.com/
   zip: '32202'
+- name: Second Saturday Record & CD Show
+  start_date: '2027-05-08'
+  end_date: '2027-05-08'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Glass City Record Show
   start_date: '2027-05-16'
   end_date: '2027-05-16'
@@ -1733,6 +2147,21 @@
   zip: '48151'
   admission: $3 from 10 AM; early $15 (8 AM)
   table_count: 62
+- name: Long Island Music Lover's Faire
+  start_date: '2027-05-16'
+  end_date: '2027-05-16'
+  city: Massapequa
+  state: NY
+  zip: '11758'
+  venue: American Legion Post 1066
+  organizer: Shows & Expos
+  categories: *id005
+  url: http://www.showsandexpos.com/
+  series_id: long-island-music-lovers-faire
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: Lansing Record & CD Show
   start_date: '2027-05-22'
   end_date: '2027-05-22'
@@ -1752,6 +2181,21 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '48864'
   admission: $2 from 10 AM; early $7 (8 AM)
+- name: The Montclair Record Riot
+  start_date: '2027-05-22'
+  end_date: '2027-05-23'
+  city: Montclair
+  state: NJ
+  zip: '07042'
+  venue: Montclair Flea
+  organizer: Record Riots
+  categories: *id007
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: montclair-record-riot
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
 - name: Analog Fest (Music Expos)
   start_date: '2027-05-23'
   end_date: '2027-05-23'
@@ -1824,6 +2268,38 @@
   organizer: Midwest Music Marketplace
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+- name: Virginia Music Collectors Show
+  start_date: '2027-06-12'
+  end_date: '2027-06-12'
+  city: Salem
+  state: VA
+  zip: '24153'
+  venue: Baymont Inn
+  organizer: Greg Neal Shows
+  categories: *id006
+  url: https://www.facebook.com/GregNealShows
+  series_id: virginia-music-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  admission: $2
+- name: Second Saturday Record & CD Show
+  start_date: '2027-06-12'
+  end_date: '2027-06-12'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Clemmons Record Show
   start_date: '2027-06-13'
   end_date: '2027-06-13'
@@ -1929,6 +2405,22 @@
   admission: $5; early $10 (9 AM)
   table_count: 50
   address: Veterans Way
+- name: Second Saturday Record & CD Show
+  start_date: '2027-07-10'
+  end_date: '2027-07-10'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: St. Louis Record Show
   start_date: '2027-07-11'
   end_date: '2027-07-11'
@@ -1947,6 +2439,22 @@
   zip: '63112'
   admission: $3; early $5 (8:30 AM)
   table_count: 82
+- name: South Bend Record Show
+  start_date: '2027-07-11'
+  end_date: '2027-07-11'
+  city: South Bend
+  state: IN
+  zip: '46637'
+  venue: Gillespie Conference Center at Hilton Garden Inn
+  organizer: FTR Vinyl
+  categories: *id003
+  url: https://ftrvinyl.com/southbend/
+  series_id: south-bend-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ftrvinyl.com/southbend/
+  admission: $2; early $7 (9-11 AM)
 - name: The Wilson Record Show
   start_date: '2027-07-17'
   end_date: '2027-07-17'
@@ -2054,6 +2562,22 @@
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
   zip: '60502'
+- name: Second Saturday Record & CD Show
+  start_date: '2027-08-14'
+  end_date: '2027-08-14'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Kalamazoo Record & CD Show
   start_date: '2027-08-15'
   end_date: '2027-08-15'
@@ -2124,6 +2648,22 @@
   organizer: Midwest Music Marketplace
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+- name: Second Saturday Record & CD Show
+  start_date: '2027-09-11'
+  end_date: '2027-09-11'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: The Red Bank Record Riot
   start_date: '2027-09-12'
   end_date: '2027-09-12'
@@ -2198,6 +2738,21 @@
   zip: '48090'
   admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
   address: 2590 Schoenherr Rd
+- name: Long Island Music Lover's Faire
+  start_date: '2027-09-19'
+  end_date: '2027-09-19'
+  city: Massapequa
+  state: NY
+  zip: '11758'
+  venue: American Legion Post 1066
+  organizer: Shows & Expos
+  categories: *id005
+  url: http://www.showsandexpos.com/
+  series_id: long-island-music-lovers-faire
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: DuPage Record Show
   start_date: '2027-09-26'
   end_date: '2027-09-26'
@@ -2249,6 +2804,38 @@
   address: 1601 S. Rogers St.
   zip: '47403'
   organizer: FTR Vinyl
+- name: South Bend Record Show
+  start_date: '2027-10-03'
+  end_date: '2027-10-03'
+  city: South Bend
+  state: IN
+  zip: '46637'
+  venue: Gillespie Conference Center at Hilton Garden Inn
+  organizer: FTR Vinyl
+  categories: *id003
+  url: https://ftrvinyl.com/southbend/
+  series_id: south-bend-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ftrvinyl.com/southbend/
+  admission: $2; early $7 (9-11 AM)
+- name: Second Saturday Record & CD Show
+  start_date: '2027-10-09'
+  end_date: '2027-10-09'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Evansville Record Show
   start_date: '2027-10-10'
   end_date: '2027-10-10'
@@ -2368,6 +2955,21 @@
   organizer: Midwest Music Marketplace
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+- name: Westchester Record & CD Show
+  start_date: '2027-10-17'
+  end_date: '2027-10-17'
+  city: Tarrytown
+  state: NY
+  zip: '10591'
+  venue: The Westchester Marriott
+  organizer: Shows & Expos
+  categories: *id004
+  url: http://www.showsandexpos.com/
+  series_id: westchester-record-cd-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
 - name: Fort Wayne Record Show
   start_date: '2027-10-24'
   end_date: '2027-10-24'
@@ -2386,6 +2988,22 @@
   zip: '46818'
   admission: Early (9-10 a.m.) $5; general (10 a.m.-3 p.m.) free
   organizer: FTR Vinyl
+- name: Virginia Music Collectors Show
+  start_date: '2027-10-30'
+  end_date: '2027-10-30'
+  city: Salem
+  state: VA
+  zip: '24153'
+  venue: Baymont Inn
+  organizer: Greg Neal Shows
+  categories: *id006
+  url: https://www.facebook.com/GregNealShows
+  series_id: virginia-music-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  admission: $2
 - name: Orlando Record & CD Show
   start_date: '2027-10-31'
   end_date: '2027-10-31'
@@ -2458,6 +3076,22 @@
   admission: $5; early $10 (9 AM)
   table_count: 50
   address: Veterans Way
+- name: Second Saturday Record & CD Show
+  start_date: '2027-11-13'
+  end_date: '2027-11-13'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Livonia Record & CD Show
   start_date: '2027-11-14'
   end_date: '2027-11-14'
@@ -2529,6 +3163,21 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '48864'
   admission: $2 from 10 AM; early $7 (8 AM)
+- name: Long Island Music Lover's Faire
+  start_date: '2027-11-21'
+  end_date: '2027-11-21'
+  city: Massapequa
+  state: NY
+  zip: '11758'
+  venue: American Legion Post 1066
+  organizer: Shows & Expos
+  categories: *id005
+  url: http://www.showsandexpos.com/
+  series_id: long-island-music-lovers-faire
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://www.recordshowmania.com/
 - name: The Howard County Record Riot
   start_date: '2027-11-27'
   end_date: '2027-11-27'
@@ -2581,6 +3230,22 @@
   zip: '48090'
   admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
   address: 2590 Schoenherr Rd
+- name: South Bend Record Show
+  start_date: '2027-12-05'
+  end_date: '2027-12-05'
+  city: South Bend
+  state: IN
+  zip: '46637'
+  venue: Gillespie Conference Center at Hilton Garden Inn
+  organizer: FTR Vinyl
+  categories: *id003
+  url: https://ftrvinyl.com/southbend/
+  series_id: south-bend-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: seed
+  source_url: https://ftrvinyl.com/southbend/
+  admission: $2; early $7 (9-11 AM)
 - name: Roundhouse Record Show
   start_date: '2027-12-11'
   end_date: '2027-12-11'
@@ -2598,6 +3263,22 @@
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
   zip: '60502'
+- name: Second Saturday Record & CD Show
+  start_date: '2027-12-11'
+  end_date: '2027-12-11'
+  city: Wayne
+  state: NJ
+  zip: '07470'
+  venue: Wayne PAL
+  organizer: Shows & Expos
+  categories: *id002
+  url: http://www.showsandexpos.com/record-show-wayne.htm
+  series_id: second-saturday-wayne
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://recordstoredirectory.com/record-shows/january-2027/
+  admission: $6, or $3 with ePostcard; early $15 from 8 AM
 - name: Kalamazoo Record & CD Show
   start_date: '2027-12-12'
   end_date: '2027-12-12'
@@ -2634,3 +3315,18 @@
   organizer: Midwest Music Marketplace
   source: seed
   source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+- name: Westchester Record & CD Show
+  start_date: '2027-12-26'
+  end_date: '2027-12-26'
+  city: Tarrytown
+  state: NY
+  zip: '10591'
+  venue: The Westchester Marriott
+  organizer: Shows & Expos
+  categories: *id004
+  url: http://www.showsandexpos.com/
+  series_id: westchester-record-cd-show
+  last_verified: '2026-12-05'
+  event_type: show
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
