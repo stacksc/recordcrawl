@@ -1,3 +1,4 @@
+import { snapRadius, useAccount } from "../lib/account";
 import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
@@ -16,6 +17,8 @@ const WHEN = [
 const RADII = [25, 50, 100, 250, 500].map((r) => ({ value: String(r), label: `${r} miles` }));
 
 export function SearchPage() {
+  const acct = useAccount();
+  const defRadius = String(snapRadius(acct.prefs?.radius, 50));
   const [sp, setSp] = useSearchParams();
   const [hover, setHover] = useState<string | null>(null);
   const get = (k: string, d = "") => sp.get(k) ?? d;
@@ -42,7 +45,7 @@ export function SearchPage() {
     n.delete("offset");
     if (n.toString() !== sp.toString()) setSp(n, { replace: true });
   };
-  const query = qs({ q: get("q"), near, lat: located ? lat : undefined, lon: located ? lon : undefined, radius: near || located ? get("radius", "50") : undefined, state: get("state"), when: get("when", "upcoming"), type: get("type"), category: cats, limit: 100 });
+  const query = qs({ q: get("q"), near, lat: located ? lat : undefined, lon: located ? lon : undefined, radius: near || located ? get("radius", defRadius) : undefined, state: get("state"), when: get("when", "upcoming"), type: get("type"), category: cats, limit: 100 });
   const res = useQuery({ queryKey: ["search", query], queryFn: ({ signal }) => api.search(query, signal), placeholderData: (p) => p });
   const states = useQuery({ queryKey: ["states"], queryFn: api.states });
   const stateOpts = [{ value: "", label: "All states" }, ...(states.data ?? []).map((s: StateCount) => ({ value: s.abbrev, label: s.name, hint: String(s.count) }))];
@@ -57,7 +60,7 @@ export function SearchPage() {
           onClear={() => { setNearInput(""); set({ near: null, lat: null, lon: null }); }}
           onBlur={() => { if (nearInput.trim() !== near) apply(nearInput.trim(), qInput.trim()); }}
           placeholder={located ? "Your location (type to change)" : "ZIP or City, ST"} aria-label="Near" autoComplete="off" />
-        <Select label="Radius" value={get("radius", "50")} onChange={(v) => set({ radius: v })} options={RADII} />
+        <Select label="Radius" value={get("radius", defRadius)} onChange={(v) => set({ radius: v })} options={RADII} />
         <Select label="When" value={get("when", "upcoming")} onChange={(v) => set({ when: v })} options={WHEN} />
         <Select label="State" value={get("state")} onChange={(v) => set({ state: v })} options={stateOpts} searchable />
         <ClearableInput value={qInput} onChange={setQInput} onClear={() => { setQInput(""); set({ q: null }); }}
