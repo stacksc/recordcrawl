@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+@theme { --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; }
+
+@layer base {
+  html { @apply bg-[#0b0f17] text-zinc-100 antialiased; }
+  body { min-height: 100vh; background: radial-gradient(ellipse 80% 320px at 50% -60px, rgb(244 63 94 / 0.16), transparent 75%), #0b0f17; background-repeat: no-repeat; }
+  ::selection { @apply bg-rose-500/30; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-rose-400; }
+}
+@layer components {
+  .menu { @apply rounded-xl border border-slate-600/40 bg-slate-900/95 shadow-2xl shadow-black/60 backdrop-blur-md; }
+  .bar { background: linear-gradient(90deg, #be123c, #fb7185); transition: width .5s ease; }
+  .card { @apply rounded-xl border border-slate-700/50 bg-slate-900/50; }
+  .card-hover { @apply transition duration-200 hover:-translate-y-px hover:border-rose-400/40 hover:bg-slate-900/80; }
+  .input { @apply w-full rounded-lg border border-slate-700/60 bg-slate-900/60 px-3 py-2 text-zinc-100 text-sm placeholder:text-zinc-500 focus:border-rose-500 focus:ring-4 focus:ring-rose-500/15 focus:outline-none; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-rose-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-rose-400 disabled:opacity-50; }
+  .chip { @apply inline-flex items-center rounded-full border border-zinc-700 bg-zinc-800/60 px-2 py-0.5 text-xs text-zinc-300; }
+}
+.leaflet-container { background: #0b0f17; font-family: inherit; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #18181b; color: #f4f4f5; }
+.leaflet-popup-content a { color: #fcd34d; }
+.leaflet-tile-pane { filter: invert(1) hue-rotate(195deg) brightness(0.8) contrast(0.95) saturate(0.55); }
+.leaflet-control-zoom a { background: #18181b !important; color: #e4e4e7 !important; border-color: #3f3f46 !important; }
+.leaflet-control-attribution { background: rgb(11 15 23 / 0.7) !important; color: #71717a !important; }
+.leaflet-control-attribution a { color: #a1a1aa !important; }
+.marker-cluster-small, .marker-cluster-medium, .marker-cluster-large { background: none !important; }
+.pin { display: block; width: 14px; height: 14px; margin: 2px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #ffe4e6, #f43f5e 60%, #be123c);
+  box-shadow: 0 0 0 2px rgb(11 15 23 / 0.7), 0 0 12px 3px rgb(244 63 94 / 0.5); transition: transform .15s; }
+.pin { position: relative; }
+.leaflet-marker-icon:hover .pin { transform: scale(1.4); box-shadow: 0 0 0 2px rgb(11 15 23 / 0.7), 0 0 20px 7px rgb(251 113 133 / 0.85); }
+/* Orbs: every pin gives off a soft ring that swells and fades; shows starting within a week pulse faster and brighter.
+   Delays are staggered so pins don't pulse in step. (Pins hidden inside a cluster badge aren't in the page at all.) */
+.pin::before { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid rgb(251 113 133 / 0.55); animation: orb 3.4s ease-out infinite; pointer-events: none; }
+.pin-soon::before { border-color: rgb(253 164 175 / 0.95); border-width: 3px; animation-duration: 1.9s; }
+.leaflet-marker-icon:nth-child(3n) .pin::before { animation-delay: .9s; }
+.leaflet-marker-icon:nth-child(3n+1) .pin::before { animation-delay: 1.8s; }
+@keyframes orb { from { transform: scale(.8); opacity: 1; } to { transform: scale(3); opacity: 0; } }
+.pin-hot { transform: scale(1.6); background: radial-gradient(circle at 35% 35%, #fff, #67e8f9 60%, #0891b2);
+  box-shadow: 0 0 0 2px rgb(11 15 23 / 0.7), 0 0 22px 7px rgb(103 232 249 / 0.8); }
+.pin-hot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid rgb(103 232 249 / 0.9); animation: ping 1.4s ease-out infinite; }
+@keyframes ping { from { transform: scale(.6); opacity: .9; } to { transform: scale(2.2); opacity: 0; } }
+.clus { position: relative; animation: glow 3s ease-in-out infinite; }
+.clus::before { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid rgb(251 113 133 / 0.7); animation: orb 3.2s ease-out infinite; pointer-events: none; }
+.leaflet-marker-icon:nth-child(3n) .clus::before { animation-delay: 1s; }
+.leaflet-marker-icon:nth-child(3n+1) .clus::before { animation-delay: 2s; }
+@keyframes glow { 50% { box-shadow: 0 0 26px 8px rgb(244 63 94 / 0.55); } }
+@media (prefers-reduced-motion: reduce) { .pin::before, .pin-hot::after, .clus, .clus::before { animation: none; } .pin::before { opacity: .5; } }
+.pin-center { display: block; width: 12px; height: 12px; margin: 2px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 0 3px rgb(56 189 248 / 0.25); }
+.clus { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; font-size: 12px; font-weight: 700; color: #1a0509;
+  background: radial-gradient(circle at 35% 30%, #fb7185, #e11d48); border: 2px solid rgb(255 228 230 / 0.8); box-shadow: 0 0 18px 4px rgb(244 63 94 / 0.4); }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(244 63 94 / 0.35) transparent; }
+input, button, textarea { font: inherit; }

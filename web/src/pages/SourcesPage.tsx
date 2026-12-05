@@ -1,0 +1,48 @@
+import { useQuery } from "@tanstack/react-query";
+import { ExternalLink } from "lucide-react";
+import { api } from "../lib/api";
+
+const MORE = [
+  { group: "Other record show calendars", note: "Independent calendars worth checking too. RecordCrawl does not copy from them.", links: [
+    ["Vinyl Times record show calendar", "https://vinyltimes.com/vinyl-record-shows-calendar/"], ["Record Shows of America", "https://recordshowsofamerica.com/show/"],
+    ["Goldmine record show calendar", "https://www.goldminemag.com/record-show-calendar/"]] },
+  { group: "Organizers we list", note: "Most listings come from a handful of organizers who publish dates on their own sites.", links: [
+    ["FTR Vinyl", "https://ftrvinyl.com"], ["Record Riots", "https://www.recordriots.com/record-riot-calendar/"], ["Orlando Record Show", "https://orlandorecordshow.com"]] },
+];
+
+export function SourcesPage() {
+  const q = useQuery({ queryKey: ["sources"], queryFn: api.sources });
+  return (
+    <div className="mx-auto max-w-3xl space-y-8">
+      <header>
+        <h1 className="text-3xl font-bold tracking-tight">Sources</h1>
+        <p className="mt-2 text-zinc-400">Every listing here was checked against the organizer's or auctioneer's own page, not copied from another calendar. Dates change, so each listing links back to its source: confirm before you go.</p>
+      </header>
+      <section>
+        <h2 className="mb-3 text-lg font-semibold">Where our listings come from</h2>
+        {q.isLoading && <p className="text-zinc-400">Loading…</p>}
+        <ul className="divide-y divide-slate-800 rounded-xl border border-slate-700/50 bg-slate-900/50">
+          {q.data?.map((s) => (
+            <li key={s.host} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm">
+              <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="flex min-w-0 items-center gap-1.5 text-rose-200 hover:underline">
+                <span className="truncate">{s.name}</span><ExternalLink size={12} className="shrink-0" />
+              </a>
+              <span className="shrink-0 text-xs text-zinc-500">{s.host} · {s.listings} listing{s.listings === 1 ? "" : "s"}{s.last_verified ? ` · checked ${s.last_verified}` : ""}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+      {MORE.map((g) => (
+        <section key={g.group}>
+          <h2 className="text-lg font-semibold">{g.group}</h2>
+          <p className="mb-3 text-sm text-zinc-400">{g.note}</p>
+          <div className="flex flex-wrap gap-2">
+            {g.links.map(([n, u]) => (
+              <a key={u} href={u} target="_blank" rel="noopener noreferrer nofollow" className="chip !px-3 !py-1.5 hover:border-rose-400 hover:text-rose-200">{n} <ExternalLink size={11} className="ml-1" /></a>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  );
+}

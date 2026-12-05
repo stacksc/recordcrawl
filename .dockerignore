@@ -1,0 +1,12 @@
+.git
+.venv
+**/__pycache__
+**/node_modules
+web/dist
+tests
+data/source/sample_shows.yaml
+data/submissions.db
+.env
+.env.*
+*.pem
+*.key
