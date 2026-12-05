@@ -9,6 +9,7 @@ export interface SearchResults {
   total: number; center: Center | null; radius_mi: number | null; hits: Show[]; map_hits: Show[]; notice: string | null;
   facets: { month: [string, number][]; state: [string, number][]; category: [string, number][] };
 }
+export interface Insights { total: number; series: number; confirmed: number; by_state: [string, number][]; by_month: [string, number][]; by_organizer: [string, number][] }
 export interface Stats { shows: number; upcoming: number; auctions: number; states: number; cities: number }
 export interface Weekend { center: Center; from: string; to: string; hits: Show[] }
 export interface Source { name: string; host: string; url: string; listings: number; auctions: number; last_verified: string | null }
@@ -43,6 +44,7 @@ export const qs = (o: Record<string, string | number | string[] | undefined>) =>
 
 export const api = {
   stats: () => call<Stats>("/api/stats"),
+  insights: () => call<Insights>("/api/insights"),
   sources: () => call<Source[]>("/api/sources"),
   states: () => call<StateCount[]>("/api/states"),
   weekend: (near: string) => call<Weekend>(`/api/weekend?${qs({ near })}`),

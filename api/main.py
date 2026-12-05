@@ -221,6 +221,18 @@ def stats():
             "cities": len({(r["state_abbrev"], r["city"]) for r in rows})}
 
 
+@app.get("/api/insights")
+def insights():
+    """Counts for the 'By the numbers' section: by state, month, organizer and how sure the date is."""
+    rows = all_shows()
+    org = Counter(((r.get("organizer") or "Other").split(" (")[0]) for r in rows)
+    return {"total": len(rows), "series": len({r.get("series_id") or r["id"] for r in rows}),
+            "confirmed": sum(r.get("source") != "listing" for r in rows),
+            "by_state": [[STATES.get(a, a), n] for a, n in Counter(r["state_abbrev"] for r in rows).most_common()],
+            "by_month": sorted(Counter(r["start_date"][:7] for r in rows).items()),
+            "by_organizer": org.most_common(8)}
+
+
 @app.get("/api/search", response_model=SearchResults)
 def search(
     q: str = Query("", max_length=200),
