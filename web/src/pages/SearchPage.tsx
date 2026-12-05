@@ -55,6 +55,7 @@ export function SearchPage() {
 
   return (
     <div className="space-y-5">
+      <h1 className="sr-only">Find shows</h1>
       <form className="grid gap-2 sm:grid-cols-2 lg:grid-cols-6" onSubmit={(e) => { e.preventDefault(); apply(nearInput.trim(), qInput.trim()); }}>
         <ClearableInput className="lg:col-span-2" value={nearInput} onChange={setNearInput} showClear={nearInput !== "" || located}
           onClear={() => { setNearInput(""); set({ near: null, lat: null, lon: null }); }}

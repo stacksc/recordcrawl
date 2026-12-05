@@ -116,5 +116,19 @@ export function MapView({ places, center, radiusMi, highlightId, selectedId, onS
     if (!selectedId) map.current?.closePopup();
   }, [highlightId, selectedId, places]);
 
+  useEffect(() => {
+    // Leaflet gives marker and cluster icons role="button" without a name: label them for screen readers.
+    const root = el.current;
+    if (!root) return;
+    const fix = () => root.querySelectorAll<HTMLElement>('.leaflet-marker-icon[role="button"]:not([aria-label])').forEach((n) => {
+      const t = n.getAttribute("title"), c = n.textContent?.trim();
+      n.setAttribute("aria-label", t || (c ? `${c} places here, zoom in` : "Map marker"));
+    });
+    fix();
+    const mo = new MutationObserver(fix);
+    mo.observe(root, { childList: true, subtree: true });
+    return () => mo.disconnect();
+  }, []);
+
   return <div ref={el} className={`rounded-xl border border-slate-700/60 ${className}`} />;
 }
