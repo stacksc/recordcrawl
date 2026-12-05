@@ -233,6 +233,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
+  admission: $2 from 10 AM; early $5 (8 AM)
 - name: Harrisonburg Record Riot (Holiday Expo)
   start_date: '2026-12-19'
   end_date: '2026-12-19'
@@ -494,7 +495,7 @@
   event_type: show
   source: listing
   venue: Ramada Hotel & Conference Center
-  address: Hartley Rd
+  address: 3130 Hartley Rd
   organizer: thatCDguy
   admission: Free
   table_count: 65
@@ -537,6 +538,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48103'
+  admission: $4 from 10 AM; early $15 (8-10 AM)
 - name: St. Louis Record Show
   start_date: '2027-01-10'
   end_date: '2027-01-10'
@@ -553,6 +555,8 @@
   address: 4690 Lansdowne Ave
   source_url: https://recordshowsofamerica.com/
   zip: '63112'
+  admission: $3; early $5 (8:30 AM)
+  table_count: 82
 - name: Richmond Record Riot
   start_date: '2027-01-16'
   end_date: '2027-01-16'
@@ -1064,6 +1068,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
+  admission: $2 from 10 AM; early $5 (8 AM)
 - name: Warren Record Show
   start_date: '2027-02-28'
   end_date: '2027-02-28'
@@ -1079,6 +1084,8 @@
   venue: Macomb Elks Club
   source_url: https://recordshowsofamerica.com/
   zip: '48090'
+  admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
+  address: 2590 Schoenherr Rd
 - name: Livonia Record & CD Show
   start_date: '2027-03-04'
   end_date: '2027-03-04'
@@ -1097,6 +1104,8 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48151'
+  admission: $3 from 10 AM; early $15 (8 AM)
+  table_count: 62
 - name: Colorado Springs Record Show
   start_date: '2027-03-13'
   end_date: '2027-03-13'
@@ -1170,6 +1179,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48864'
+  admission: $2 from 10 AM; early $7 (8 AM)
 - name: Greenwood Record Show
   start_date: '2027-03-13'
   end_date: '2027-03-13'
@@ -1185,6 +1195,9 @@
   venue: VFW 1842
   source_url: https://recordshowsofamerica.com/
   zip: '46142'
+  admission: $5; early $10 (9 AM)
+  table_count: 50
+  address: Veterans Way
 - name: Jacksonville Record & CD Festival
   start_date: '2027-03-13'
   end_date: '2027-03-13'
@@ -1199,7 +1212,7 @@
   event_type: show
   source: listing
   venue: Ramada Hotel & Conference Center
-  address: Hartley Rd
+  address: 3130 Hartley Rd
   organizer: thatCDguy
   admission: Free
   table_count: 65
@@ -1273,6 +1286,8 @@
   address: 4690 Lansdowne Ave
   source_url: https://recordshowsofamerica.com/
   zip: '63112'
+  admission: $3; early $5 (8:30 AM)
+  table_count: 82
 - name: WPKN Music Mash 2027
   start_date: '2027-03-20'
   end_date: '2027-03-20'
@@ -1452,6 +1467,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48103'
+  admission: $4 from 10 AM; early $15 (8-10 AM)
 - name: Record Rager
   start_date: '2027-04-17'
   end_date: '2027-04-17'
@@ -1506,6 +1522,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
+  admission: $2 from 10 AM; early $5 (8 AM)
 - name: Warren Record Show
   start_date: '2027-04-25'
   end_date: '2027-04-25'
@@ -1521,6 +1538,8 @@
   venue: Macomb Elks Club
   source_url: https://recordshowsofamerica.com/
   zip: '48090'
+  admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
+  address: 2590 Schoenherr Rd
 - name: The South Street Record Riot (Spring Fest)
   start_date: '2027-05-01'
   end_date: '2027-05-01'
@@ -1573,6 +1592,8 @@
   address: 4690 Lansdowne Ave
   source_url: https://recordshowsofamerica.com/
   zip: '63112'
+  admission: $3; early $5 (8:30 AM)
+  table_count: 82
 - name: Jacksonville Record & CD Festival
   start_date: '2027-05-08'
   end_date: '2027-05-08'
@@ -1587,7 +1608,7 @@
   event_type: show
   source: listing
   venue: Ramada Hotel & Conference Center
-  address: Hartley Rd
+  address: 3130 Hartley Rd
   organizer: thatCDguy
   admission: Free
   table_count: 65
@@ -1648,6 +1669,8 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48151'
+  admission: $3 from 10 AM; early $15 (8 AM)
+  table_count: 62
 - name: Lansing Record & CD Show
   start_date: '2027-05-22'
   end_date: '2027-05-22'
@@ -1666,6 +1689,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48864'
+  admission: $2 from 10 AM; early $7 (8 AM)
 - name: Analog Fest (Music Expos)
   start_date: '2027-05-23'
   end_date: '2027-05-23'
@@ -1806,6 +1830,9 @@
   venue: VFW 1842
   source_url: https://recordshowsofamerica.com/
   zip: '46142'
+  admission: $5; early $10 (9 AM)
+  table_count: 50
+  address: Veterans Way
 - name: St. Louis Record Show
   start_date: '2027-07-11'
   end_date: '2027-07-11'
@@ -1822,6 +1849,8 @@
   address: 4690 Lansdowne Ave
   source_url: https://recordshowsofamerica.com/
   zip: '63112'
+  admission: $3; early $5 (8:30 AM)
+  table_count: 82
 - name: Ann Arbor Monster Record & CD Show
   start_date: '2027-07-18'
   end_date: '2027-07-18'
@@ -1840,6 +1869,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48103'
+  admission: $4 from 10 AM; early $15 (8-10 AM)
 - name: Fort Wayne Record Show
   start_date: '2027-07-25'
   end_date: '2027-07-25'
@@ -1876,6 +1906,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48864'
+  admission: $2 from 10 AM; early $7 (8 AM)
 - name: Glass City Record Show
   start_date: '2027-08-08'
   end_date: '2027-08-08'
@@ -1912,6 +1943,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
+  admission: $2 from 10 AM; early $5 (8 AM)
 - name: Record Rager
   start_date: '2027-08-28'
   end_date: '2027-08-28'
@@ -1966,6 +1998,8 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48151'
+  admission: $3 from 10 AM; early $15 (8 AM)
+  table_count: 62
 - name: St. Louis Record Show
   start_date: '2027-09-12'
   end_date: '2027-09-12'
@@ -1982,6 +2016,8 @@
   address: 4690 Lansdowne Ave
   source_url: https://recordshowsofamerica.com/
   zip: '63112'
+  admission: $3; early $5 (8:30 AM)
+  table_count: 82
 - name: Warren Record Show
   start_date: '2027-09-19'
   end_date: '2027-09-19'
@@ -1997,6 +2033,8 @@
   venue: Macomb Elks Club
   source_url: https://recordshowsofamerica.com/
   zip: '48090'
+  admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
+  address: 2590 Schoenherr Rd
 - name: WFMU Record Fair
   start_date: '2027-10-01'
   end_date: '2027-10-03'
@@ -2115,6 +2153,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48103'
+  admission: $4 from 10 AM; early $15 (8-10 AM)
 - name: Fort Wayne Record Show
   start_date: '2027-10-24'
   end_date: '2027-10-24'
@@ -2201,6 +2240,8 @@
   address: 4690 Lansdowne Ave
   source_url: https://recordshowsofamerica.com/
   zip: '63112'
+  admission: $3; early $5 (8:30 AM)
+  table_count: 82
 - name: Greenwood Record Show
   start_date: '2027-11-13'
   end_date: '2027-11-13'
@@ -2216,6 +2257,9 @@
   venue: VFW 1842
   source_url: https://recordshowsofamerica.com/
   zip: '46142'
+  admission: $5; early $10 (9 AM)
+  table_count: 50
+  address: Veterans Way
 - name: Livonia Record & CD Show
   start_date: '2027-11-14'
   end_date: '2027-11-14'
@@ -2234,6 +2278,8 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48151'
+  admission: $3 from 10 AM; early $15 (8 AM)
+  table_count: 62
 - name: Richmond Record Riot
   start_date: '2027-11-20'
   end_date: '2027-11-20'
@@ -2267,6 +2313,7 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '48864'
+  admission: $2 from 10 AM; early $7 (8 AM)
 - name: The Howard County Record Riot
   start_date: '2027-11-27'
   end_date: '2027-11-27'
@@ -2300,6 +2347,8 @@
   venue: Macomb Elks Club
   source_url: https://recordshowsofamerica.com/
   zip: '48090'
+  admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
+  address: 2590 Schoenherr Rd
 - name: Kalamazoo Record & CD Show
   start_date: '2027-12-12'
   end_date: '2027-12-12'
@@ -2318,3 +2367,4 @@
   organizer: Rerun Records (Rod Branham)
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
+  admission: $2 from 10 AM; early $5 (8 AM)
