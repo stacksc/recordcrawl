@@ -57,6 +57,7 @@ export function ShowPage() {
         {s.source === "listing" && <p className="rounded-lg border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-amber-200">Unconfirmed date. This one comes from a listing site, not the organizer's own page. Check with the organizer before you go.</p>}
         <p className="text-xs text-zinc-500">{s.last_verified ? `Last verified ${s.last_verified}.` : "Not yet verified."} Always confirm with the organizer.</p>
         <Meetups s={s} />
+        <p className="text-xs text-zinc-500"><a className="underline hover:text-zinc-300" href={`https://collectandcrawl.cloud/feedback?from=recordcrawl.cloud&show=${encodeURIComponent(s.id)}&name=${encodeURIComponent(s.name)}`}>Report a problem with this listing</a></p>
       </article>
       <MapView className="h-80 lg:h-[420px]" places={[s]} />
     </div>
