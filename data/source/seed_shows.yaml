@@ -1,5 +1,24 @@
 # Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
 # Merge new batches with: python data/merge_seed.py batch.yaml --write
+- name: The Cleveland West Record Riot (Pre-Christmas DIG)
+  start_date: '2026-12-05'
+  end_date: '2026-12-05'
+  city: North Olmsted
+  state: OH
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/cleveland-west-oh/
+  series_id: cleveland-west-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Great Northern Mall
+  address: 4954 Great Northern Boulevard
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  admission: $5; early $15 at 10 AM; 11 AM-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/cleveland-west-oh/
+  zip: '44070'
 - name: Record Riot (Plainville)
   start_date: '2026-12-06'
   end_date: '2026-12-06'
@@ -48,6 +67,82 @@
   venue: Franklin Park Mall
   organizer: Record Riots
   zip: '43608'
+- name: The Harrisburg Record Riot
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Harrisburg
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/harrisburg-hershey-pa/
+  series_id: harrisburg-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: IW Abel Banquet Hall
+  address: 200 Gibson Street (Steelton)
+  organizer: Record Riots
+  table_count: 40 tables of LPs
+  zip: '17113'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/harrisburg-hershey-pa/
+- name: The Plainville Record Riot
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Plainville
+  state: CT
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/plainville-ct/
+  series_id: plainville-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Plainville VFW
+  address: 7 Northwest Drive
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '06062'
+  admission: $5; early $10 at 8 AM; 9:30 AM-3:30 PM
+  source: seed
+  source_url: https://www.recordriots.com/plainville-ct/
+- name: The Toledo Record Riot
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Toledo
+  state: OH
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/toledo-oh/
+  series_id: toledo-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Franklin Park Mall
+  address: 5001 Monroe Street
+  organizer: Record Riots
+  table_count: 30+ tables of LPs & CDs
+  admission: $5; early $15 at 11 AM; 12 noon-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/toledo-oh/
+  zip: '43608'
+- name: The Westchester Record Riot
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Elmsford
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/elmsford-ny/
+  series_id: elmsford-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Captain Lawrence Brewing Company
+  address: 444 Saw Mill River Rd.
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '10523'
+  admission: $5; early $10 at 11 AM; 12 noon-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/elmsford-ny/
 - name: Harrisonburg Record Riot (Holiday Expo)
   start_date: '2026-12-19'
   end_date: '2026-12-19'
@@ -63,6 +158,42 @@
   event_type: show
   organizer: Record Riots
   zip: '22803'
+- name: The Harrisonburg Record Riot (Holiday Expo)
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Harrisonburg
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/harrisonburg-va/
+  series_id: harrisonburg-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Horizons Edge Sports Campus
+  address: 325 Cornerstone Lane
+  organizer: Record Riots
+  table_count: 30+ tables of LPs, CDs & 45s
+  zip: '22802'
+  admission: Free admission; 9 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/harrisonburg-va/
+- categories: &id001
+  - vinyl
+  last_verified: '2026-12-04'
+  source: seed
+  event_type: show
+  name: The Arbutus Record Show
+  start_date: '2026-12-20'
+  end_date: '2026-12-20'
+  city: Arbutus
+  state: MD
+  venue: Arbutus Volunteer Fire Department Hall
+  admission: Free
+  organizer: Arbutus Record Show
+  url: https://arbutusrecordshow.net/
+  source_url: https://arbutusrecordshow.net/
+  series_id: arbutus-record-show
+  zip: '21227'
 - name: Record Riot (Buffalo)
   start_date: '2027-01-02'
   end_date: '2027-01-02'
@@ -79,6 +210,44 @@
   venue: Knights Columbus Hall
   organizer: Record Riots
   zip: '14204'
+- name: The Buffalo Record Riot (Holiday Special)
+  start_date: '2027-01-02'
+  end_date: '2027-01-02'
+  city: Cheektowaga
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/buffalo/
+  series_id: buffalo-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: The Knights of Columbus
+  address: 2735 Union Road
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '14227'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/buffalo/
+- name: The Toms River Record Riot
+  start_date: '2027-01-02'
+  end_date: '2027-01-02'
+  city: Toms River
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/toms-river-nj/
+  series_id: toms-river-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: American Legion Post 129
+  address: 2025 Church Road
+  organizer: Record Riots
+  table_count: 42 tables of LPs, CDs & 45s
+  zip: 08753
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/toms-river-nj/
 - name: Record Riot (Rochester)
   start_date: '2027-01-03'
   end_date: '2027-01-03'
@@ -127,6 +296,119 @@
   venue: DoubleTree by Hilton Washington DC North/Gaithersburg
   organizer: Record Riots
   zip: '20877'
+- categories: *id001
+  last_verified: '2026-12-04'
+  source: seed
+  event_type: show
+  name: Spin in the New Year (Music Expos)
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Woburn
+  state: MA
+  venue: Crowne Plaza Hotel, Grand Ballroom
+  address: 15 Middlesex Canal Park Rd
+  admission: $5 cash; early bird $10 from 9am (10am-3pm)
+  table_count: 60
+  organizer: Music Expos
+  url: http://musicexpos.com/
+  source_url: http://musicexpos.com/
+  series_id: music-expos-woburn
+  zip: 01801
+- name: Gaithersburg Record Riot (Post-Holiday Expo)
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Gaithersburg
+  state: MD
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/gaithersburg-md/
+  series_id: gaithersburg-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Gaithersburg Doubletree Hotel
+  address: 620 Perry Parkway
+  organizer: Record Riots
+  table_count: 30+ tables of LPs, CDs & 45s
+  zip: '20877'
+  admission: $5 all day; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/gaithersburg-md/
+- name: The Leesport Record Riot
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Leesport
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/leesport-pa/
+  series_id: leesport-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Leesport Farmers Market
+  address: 312 Gernants Church Road
+  organizer: Record Riots
+  table_count: 35+ tables of LPs, CDs & 45s
+  zip: '19533'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/leesport-pa/
+- name: The Rochester Record Riot
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Henrietta
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/rochester-ny/
+  series_id: rochester-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: RIT Inn & Conference Center
+  address: 5257 W. Henrietta Street
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '14467'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/rochester-ny/
+- name: The Easton Record Riot (Lehigh Valley)
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Palmer Township
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/palmer-township-pa/
+  series_id: easton-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Charles Chrin Community Center
+  address: 4100 Green Pond Road
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '18045'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/palmer-township-pa/
+- name: Clark Record Riot
+  start_date: '2027-01-10'
+  end_date: '2027-01-10'
+  city: Clark
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/clark-nj/
+  series_id: clark-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Arthur C. Johnson High School cafeteria
+  address: 365 Westfield Avenue
+  organizer: Record Riots
+  table_count: 50+ tables of LPs, CDs & 45s
+  zip: '07066'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/clark-nj/
 - name: Richmond Record Riot
   start_date: '2027-01-16'
   end_date: '2027-01-16'
@@ -142,6 +424,25 @@
   event_type: show
   organizer: Record Riots
   zip: '23218'
+- name: The Richmond Record Riot
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Richmond
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/richmond-va/
+  series_id: richmond-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Stoney Point Fashion Center
+  address: 9200 Stoney Point Parkway
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '23235'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/richmond-va/
 - name: Fredericksburg Record Riot
   start_date: '2027-01-17'
   end_date: '2027-01-17'
@@ -157,6 +458,44 @@
   event_type: show
   organizer: Record Riots
   zip: '22402'
+- name: The Burlington Record Riot
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Burlington
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/burlington-nj/
+  series_id: burlington-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: 'Burlington Lodge #32 F&AM'
+  address: 2308 Mount Holly Road
+  organizer: Record Riots
+  table_count: 30+ tables of LPs, CDs & 45s
+  zip: 08016
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/burlington-nj/
+- name: The Fredericksburg Record Riot
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Spotsylvania Courthouse
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/fredericksburg-va/
+  series_id: fredericksburg-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: American Legion Post 320
+  address: 8456 Brock Rd
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '22553'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/fredericksburg-va/
 - name: Fairfax Record Riot (MLK Day Special)
   start_date: '2027-01-18'
   end_date: '2027-01-18'
@@ -172,6 +511,82 @@
   event_type: show
   organizer: Record Riots
   zip: '22034'
+- name: The Fairfax Record Riot (MLK Day Special)
+  start_date: '2027-01-18'
+  end_date: '2027-01-18'
+  city: Fairfax
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/northern-virginia/
+  series_id: fairfax-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Arlington-Fairfax Elks Lodge
+  address: 8421 Arlington Blvd
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '22031'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/northern-virginia/
+- name: The Adirondack Vinyl Slam
+  start_date: '2027-01-23'
+  end_date: '2027-01-23'
+  city: Glens Falls
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/glens-falls-ny/
+  series_id: glens-falls-vinyl-slam
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: The Shirt Factory
+  address: 71 Lawrence Street
+  organizer: Record Riots
+  table_count: 15-20 curated tables of vinyl
+  zip: '12801'
+  admission: Free; 10 AM-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/glens-falls-ny/
+- name: The Mahwah Record Riot
+  start_date: '2027-01-23'
+  end_date: '2027-01-23'
+  city: Mahwah
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/mahwah-nj/
+  series_id: mahwah-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Mahwah Municipal Building
+  address: 475 Corporate Drive
+  organizer: Record Riots
+  table_count: 35+ tables of LPs, CDs & 45s
+  zip: '07430'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/mahwah-nj/
+- name: The West Village Record Riot
+  start_date: '2027-01-23'
+  end_date: '2027-01-23'
+  city: New York
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/new-york-ny/
+  series_id: west-village-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: The Church of the Village
+  address: 201 West 13th Street
+  organizer: Record Riots
+  table_count: 30+ tables of LPs, CDs & 45s
+  zip: '10011'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/new-york-ny/
 - name: Record Roundup in Aggieland
   start_date: '2027-01-24'
   end_date: '2027-01-24'
@@ -189,6 +604,25 @@
   address: 801 University Dr E
   zip: '77840'
   organizer: Record Roundup in Aggieland
+- name: The Albany Record Riot
+  start_date: '2027-01-24'
+  end_date: '2027-01-24'
+  city: Albany
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/albany-ny/
+  series_id: albany-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Polish Community Center
+  address: 225 Washington Avenue Ext
+  organizer: Record Riots
+  table_count: 60+ tables of LPs, CDs & 45s
+  zip: '12205'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/albany-ny/
 - name: Orlando 3 Day International Record Convention
   start_date: '2027-01-29'
   end_date: '2027-01-31'
@@ -206,6 +640,174 @@
   admission: Fri $20 (good all 3 days); Sat $5; Sun $5, or $10 for 8am early entry
   organizer: Matt and Jeff's Records
   zip: '32812'
+- name: The Erie Record Riot
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Erie
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/erie-pa/
+  series_id: erie-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Perry Hi-Way Hose Company
+  address: 8281 Oliver Road
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '16509'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/erie-pa/
+- name: The Exton Record Riot
+  start_date: '2027-01-30'
+  end_date: '2027-01-30'
+  city: Exton
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/exton-pa/
+  series_id: exton-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Exton Hotel & Conference Center
+  address: 815 N Pottstown Pike Building A
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '19341'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/exton-pa/
+- name: The Batavia Record Riot
+  start_date: '2027-01-31'
+  end_date: '2027-01-31'
+  city: Batavia
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/batavia-ny/
+  series_id: batavia-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Batavia Downs Casino
+  address: 8315 Park Road
+  organizer: Record Riots
+  table_count: 35+ tables of LPs, CDs & 45s
+  zip: '14020'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/batavia-ny/
+- name: The Worcester Record Riot
+  start_date: '2027-01-31'
+  end_date: '2027-01-31'
+  city: Auburn
+  state: MA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/worcester-ma/
+  series_id: worcester-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Auburn Elks
+  address: 754 Southbridge Street
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '01501'
+  admission: $5; early $10 at 8 AM; 9:30 AM-3:30 PM
+  source: seed
+  source_url: https://www.recordriots.com/worcester-ma/
+- name: Record Rager
+  start_date: '2027-02-06'
+  end_date: '2027-02-06'
+  city: Dayton
+  state: OH
+  categories:
+  - vinyl
+  url: https://recordrager.com/
+  series_id: record-rager-dayton
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://recordrager.com/
+  event_type: show
+  venue: Hollywood Gaming at Dayton Raceway
+  admission: Small door fee; early-bird tickets
+  organizer: Record Rager
+  zip: '45422'
+- name: The Enfield Record Riot
+  start_date: '2027-02-07'
+  end_date: '2027-02-07'
+  city: Enfield
+  state: CT
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/enfield/
+  series_id: enfield-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: American Legion
+  address: 566 Enfield Street
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: 06082
+  admission: $5; early $10 at 8 AM; 9:30 AM-3:30 PM
+  source: seed
+  source_url: https://www.recordriots.com/enfield/
+- name: The Reading Record Riot
+  start_date: '2027-02-07'
+  end_date: '2027-02-07'
+  city: Reading
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/reading-pa/
+  series_id: reading-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Reverb
+  address: 1402 North 9th Street
+  organizer: Record Riots
+  table_count: 40 tables of LPs, CDs & 45s
+  zip: '19604'
+  admission: $5; early $15 at 11 AM; 12 noon-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/reading-pa/
+- name: Vinyl Bowl (Music Expos)
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Dedham
+  state: MA
+  categories:
+  - vinyl
+  url: http://musicexpos.com/
+  series_id: music-expos-dedham
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: http://musicexpos.com/
+  event_type: show
+  venue: Holiday Inn, grand ballroom
+  admission: $5 cash; early bird $10 from 9am
+  organizer: Music Expos
+  table_count: 80
+  zip: '02026'
+- name: The Jersey City Record Riot (Pet Shop Bar)
+  start_date: '2027-02-13'
+  end_date: '2027-02-13'
+  city: Jersey City
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/jersey-city-nj-pet-shop-bar/
+  series_id: jersey-city-pet-shop-bar-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Pet Shop Bar
+  address: 193 Newark Avenue
+  organizer: Record Riots
+  table_count: 12 tables of LPs
+  zip: '07302'
+  admission: Free; 12 noon-6 PM
+  source: seed
+  source_url: https://www.recordriots.com/jersey-city-nj-pet-shop-bar/
 - name: Glass City Record Show
   start_date: '2027-02-14'
   end_date: '2027-02-14'
@@ -224,6 +826,63 @@
   zip: '43614'
   admission: General admission $2
   organizer: FTR Vinyl
+- name: The Frederick Record Riot
+  start_date: '2027-02-20'
+  end_date: '2027-02-20'
+  city: Frederick
+  state: MD
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/frederick-md/
+  series_id: frederick-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: The Frederick Fairgrounds
+  address: 797 East Patrick Street
+  organizer: Record Riots
+  table_count: 50+ tables of LPs, CDs & 45s
+  zip: '21701'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/frederick-md/
+- name: The Bel Air Record Riot
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Bel Air
+  state: MD
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/bel-air-md/
+  series_id: bel-air-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: The Bel Air Armory
+  address: 37 North Main Street
+  organizer: Record Riots
+  table_count: 40+ tables
+  zip: '21014'
+  admission: $5; early $15 at 10 AM; 11 AM-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/bel-air-md/
+- name: The Saratoga Record Riot
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Saratoga Springs
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/saratoga-springs-ny/
+  series_id: saratoga-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Saratoga Springs City Center
+  address: 522 Broadway
+  organizer: Record Riots
+  table_count: 50 tables of LPs, CDs & 45s
+  zip: '12866'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/saratoga-springs-ny/
 - name: Colorado Springs Record Show
   start_date: '2027-03-13'
   end_date: '2027-03-13'
@@ -241,6 +900,44 @@
   address: 4 South Cascade Ave.
   zip: '80903'
   admission: Early bird $13 (9 AM); general $5 (10 AM-4 PM); free parking
+- name: The Hillsborough Record Riot
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Hillsborough
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/hillsborough-nj/
+  series_id: hillsborough-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Hillsborough Municipal Building
+  address: 379 South Branch Road
+  organizer: Record Riots
+  table_count: 35+ tables of LPs, CDs & 45s
+  zip: 08844
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/hillsborough-nj/
+- name: The Waldorf Record Riot
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Waldorf
+  state: MD
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/waldorf-md/
+  series_id: waldorf-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: The Old Waldorf School
+  address: 3074 Crain Highway
+  organizer: Record Riots
+  table_count: 35+ tables
+  zip: '20601'
+  admission: $5; early $15 at 10 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/waldorf-md/
 - name: Fort Wayne Record Show
   start_date: '2027-03-14'
   end_date: '2027-03-14'
@@ -274,6 +971,82 @@
   event_type: show
   organizer: Record Riots
   zip: '22034'
+- name: The Cherry Hill Record Riot
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Cherry Hill
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/cherry-hill-nj/
+  series_id: cherry-hill-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Holiday Inn
+  address: 2175 Marlton Pike West
+  organizer: Record Riots
+  table_count: 45+ tables of LPs, CDs & 45s
+  zip: 08002
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/cherry-hill-nj/
+- name: WPKN Music Mash 2027
+  start_date: '2027-03-20'
+  end_date: '2027-03-20'
+  city: Bridgeport
+  state: CT
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/wpkns-music-mash/
+  series_id: wpkn-music-mash
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Foolproof Brewing Company
+  address: 800 Union Avenue
+  organizer: Record Riots
+  table_count: 45+ tables of LPs, CDs & 45s
+  admission: $5; early $10 at 10 AM; 12-6 PM
+  source: seed
+  source_url: https://www.recordriots.com/wpkns-music-mash/
+  zip: '06602'
+- name: The Albany Vinyl Slam & Swap
+  start_date: '2027-03-20'
+  end_date: '2027-03-20'
+  city: Albany
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/albany-ny-vinyl-slam-swap/
+  series_id: albany-vinyl-slam-swap
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Common Roots Albany Outpost
+  address: 19 Quackenbush Square
+  organizer: Record Riots
+  table_count: 12 tables of vinyl
+  zip: '12206'
+  admission: Free; 12 noon-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/albany-ny-vinyl-slam-swap/
+- name: The Cleveland Record Riot (South)
+  start_date: '2027-03-21'
+  end_date: '2027-03-21'
+  city: Broadview Heights
+  state: OH
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/cleveland/
+  series_id: cleveland-south-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Woodside Event Center Gymnasium
+  address: 5025 Mill Road
+  organizer: Record Riots
+  table_count: 50+ tables of LPs, CDs & 45s
+  zip: '44147'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/cleveland/
 - name: Bloomington Music Expo
   start_date: '2027-04-03'
   end_date: '2027-04-03'
@@ -292,6 +1065,25 @@
   zip: '47403'
   admission: Early (9-10 a.m.) $7; general (10 a.m.-4 p.m.) $2; 12 and under free
   organizer: FTR Vinyl
+- name: The Jersey City Record Riot (Outdoors)
+  start_date: '2027-04-03'
+  end_date: '2027-04-03'
+  city: Jersey City
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/jersey-city-nj/
+  series_id: jersey-city-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Grove Street PATH Plaza
+  address: 100 Christopher Columbus Blvd.
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '07302'
+  admission: Free; 9 AM-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/jersey-city-nj/
 - name: Williamsburg Record Riot
   start_date: '2027-04-10'
   end_date: '2027-04-10'
@@ -307,6 +1099,25 @@
   event_type: show
   organizer: Record Riots
   zip: '23186'
+- name: The Utica Record Riot
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: North Utica
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/utica-ny/
+  series_id: utica-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Deerfield Volunteer Fire Company
+  address: 5476 Trenton Road
+  organizer: Record Riots
+  table_count: 40+ dealer tables
+  zip: '13502'
+  admission: $5; early $15 at 9 AM; 10 AM-4 PM
+  source: seed
+  source_url: https://www.recordriots.com/utica-ny/
 - name: Evansville Record Show
   start_date: '2027-04-11'
   end_date: '2027-04-11'
@@ -340,6 +1151,61 @@
   event_type: show
   organizer: Record Riots
   zip: '23218'
+- name: Record Rager
+  start_date: '2027-04-17'
+  end_date: '2027-04-17'
+  city: Dayton
+  state: OH
+  categories:
+  - vinyl
+  url: https://recordrager.com/
+  series_id: record-rager-dayton
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://recordrager.com/
+  event_type: show
+  venue: Hollywood Gaming at Dayton Raceway
+  admission: Small door fee; early-bird tickets
+  organizer: Record Rager
+  zip: '45422'
+- name: The Newtown Record Riot
+  start_date: '2027-04-18'
+  end_date: '2027-04-18'
+  city: Newtown
+  state: CT
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/newtown-ct/
+  series_id: newtown-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Edmond Town Hall
+  address: 45 Main Street
+  organizer: Record Riots
+  table_count: 30+ tables of LPs & CDs
+  admission: $5; early $10 at 9 AM; 10 AM-4:30 PM
+  source: seed
+  source_url: https://www.recordriots.com/newtown-ct/
+  zip: '06470'
+- name: The South Street Record Riot (Spring Fest)
+  start_date: '2027-05-01'
+  end_date: '2027-05-01'
+  city: Philadelphia
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/philadelphia-pa/
+  series_id: philadelphia-south-street-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Outdoors in front of Repo Records, South Street
+  address: 506 South Street
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '19147'
+  admission: Free; 10 AM-6 PM
+  source: seed
+  source_url: https://www.recordriots.com/philadelphia-pa/
 - name: Detroit Vinylfest
   start_date: '2027-05-02'
   end_date: '2027-05-02'
@@ -375,6 +1241,80 @@
   zip: '43614'
   admission: General admission $2
   organizer: FTR Vinyl
+- name: The Red Bank Record Riot
+  start_date: '2027-05-16'
+  end_date: '2027-05-16'
+  city: Red Bank
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/red-bank-nj/
+  series_id: red-bank-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Outdoors on Mechanic Street
+  address: 7 Mechanic Street
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '07701'
+  admission: Free; 10 AM-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/red-bank-nj/
+- name: Analog Fest (Music Expos)
+  start_date: '2027-05-23'
+  end_date: '2027-05-23'
+  city: Woburn
+  state: MA
+  categories:
+  - vinyl
+  url: http://musicexpos.com/
+  series_id: music-expos-woburn
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: http://musicexpos.com/
+  event_type: show
+  venue: Crowne Plaza Hotel, Grand Ballroom
+  address: 15 Middlesex Canal Park Rd
+  admission: $5 cash; early bird $10 from 9am
+  organizer: Music Expos
+  table_count: 60
+  zip: 01813
+- name: The Woodstock Vinyl Slam
+  start_date: '2027-05-29'
+  end_date: '2027-05-29'
+  city: Woodstock
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/woodstock-ny-2/
+  series_id: woodstock-vinyl-slam
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Station Bar & Curio
+  address: 101 Tinker Street
+  organizer: Record Riots
+  table_count: 12 curated tables of vinyl
+  zip: '12498'
+  admission: Free; 10 AM-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/woodstock-ny-2/
+- name: Music Expos Salem NH Record Show
+  start_date: '2027-06-26'
+  end_date: '2027-06-26'
+  city: Salem
+  state: NH
+  categories:
+  - vinyl
+  url: http://musicexpos.com/
+  series_id: music-expos-salem-nh
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: http://musicexpos.com/
+  event_type: show
+  venue: Elks main hall
+  admission: $5 cash; early bird $10 from 9am
+  organizer: Music Expos
+  zip: 03079
 - name: Orlando Record Show
   start_date: '2027-06-27'
   end_date: '2027-06-27'
@@ -391,6 +1331,25 @@
   venue: Central Florida Fairgrounds
   organizer: Matt and Jeff's Records
   zip: '32812'
+- name: Music Expos Smithfield RI Record Show
+  start_date: '2027-06-27'
+  end_date: '2027-06-27'
+  city: Smithfield
+  state: RI
+  categories:
+  - vinyl
+  url: http://musicexpos.com/
+  series_id: music-expos-smithfield-ri
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: http://musicexpos.com/
+  event_type: show
+  venue: Elks
+  address: 326 Farnum Pike (RI-104)
+  zip: 02917
+  admission: $5 cash; early bird $10 from 9am
+  organizer: Music Expos
+  table_count: 40
 - name: Nashville Record Convention
   start_date: '2027-07-09'
   end_date: '2027-07-10'
@@ -444,6 +1403,59 @@
   zip: '43614'
   admission: General admission $2
   organizer: FTR Vinyl
+- name: Record Rager
+  start_date: '2027-08-28'
+  end_date: '2027-08-28'
+  city: Dayton
+  state: OH
+  categories:
+  - vinyl
+  url: https://recordrager.com/
+  series_id: record-rager-dayton
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://recordrager.com/
+  event_type: show
+  venue: Hollywood Gaming at Dayton Raceway
+  admission: Small door fee; early-bird tickets
+  organizer: Record Rager
+  zip: '45422'
+- name: The Red Bank Record Riot
+  start_date: '2027-09-12'
+  end_date: '2027-09-12'
+  city: Red Bank
+  state: NJ
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/red-bank-nj/
+  series_id: red-bank-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Outdoors on Mechanic Street
+  address: 7 Mechanic Street
+  organizer: Record Riots
+  table_count: 40+ tables of LPs, CDs & 45s
+  zip: '07701'
+  admission: Free; 10 AM-5 PM
+  source: seed
+  source_url: https://www.recordriots.com/red-bank-nj/
+- name: WFMU Record Fair
+  start_date: '2027-10-01'
+  end_date: '2027-10-03'
+  city: New York
+  state: NY
+  categories:
+  - vinyl
+  url: https://wfmu.org/recordfair/
+  series_id: wfmu-record-fair
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://wfmu.org/recordfair/
+  event_type: show
+  venue: Metropolitan Pavilion
+  address: 125 W 18th St
+  organizer: WFMU
+  zip: '10112'
 - name: Bloomington Music Expo
   start_date: '2027-10-02'
   end_date: '2027-10-02'
@@ -476,6 +1488,25 @@
   event_type: show
   organizer: FTR Vinyl
   zip: '47701'
+- name: Music Expos Smithfield RI Record Show
+  start_date: '2027-10-16'
+  end_date: '2027-10-16'
+  city: Smithfield
+  state: RI
+  categories:
+  - vinyl
+  url: http://musicexpos.com/
+  series_id: music-expos-smithfield-ri
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: http://musicexpos.com/
+  event_type: show
+  venue: Elks
+  address: 326 Farnum Pike (RI-104)
+  zip: 02917
+  admission: $5 cash; early bird $10 from 9am
+  organizer: Music Expos
+  table_count: 40
 - name: Fairfax Record Riot
   start_date: '2027-10-17'
   end_date: '2027-10-17'
@@ -491,6 +1522,23 @@
   event_type: show
   organizer: Record Riots
   zip: '22034'
+- name: Music Expos Salem NH Record Show
+  start_date: '2027-10-17'
+  end_date: '2027-10-17'
+  city: Salem
+  state: NH
+  categories:
+  - vinyl
+  url: http://musicexpos.com/
+  series_id: music-expos-salem-nh
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: http://musicexpos.com/
+  event_type: show
+  venue: Elks main hall
+  admission: $5 cash; early bird $10 from 9am
+  organizer: Music Expos
+  zip: 03079
 - name: Fort Wayne Record Show
   start_date: '2027-10-24'
   end_date: '2027-10-24'
@@ -558,3 +1606,21 @@
   event_type: show
   organizer: Record Riots
   zip: '23218'
+- name: The Howard County Record Riot
+  start_date: '2027-11-27'
+  end_date: '2027-11-27'
+  city: West Friendship
+  state: MD
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/howard-county-record-riot-md/
+  series_id: howard-county-record-riot
+  last_verified: '2026-12-04'
+  event_type: show
+  venue: Howard County Fairgrounds (Dining Hall)
+  address: 2210 Fairgrounds Road
+  organizer: Record Riots
+  table_count: 30+ tables of LPs, CDs, tapes, 45s
+  zip: '21794'
+  source: seed
+  source_url: https://www.recordriots.com/howard-county-record-riot-md/
