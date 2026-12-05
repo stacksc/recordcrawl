@@ -1,0 +1,560 @@
+# Hand-seeded major shows. Only add a show after checking the organizer's own page; last_verified is that date.
+# Merge new batches with: python data/merge_seed.py batch.yaml --write
+- name: Record Riot (Plainville)
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Plainville
+  state: CT
+  categories:
+  - vinyl
+  url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  series_id: record-riot-plainville
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  event_type: show
+  venue: Veterans of Foreign Wars
+  organizer: Record Riots
+  zip: '06062'
+- name: Record Riot (Harrisburg)
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Harrisburg
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  series_id: record-riot-harrisburg
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  event_type: show
+  venue: I W Abel Hall
+  organizer: Record Riots
+  zip: '17103'
+- name: Record Riot (Toledo)
+  start_date: '2026-12-06'
+  end_date: '2026-12-06'
+  city: Toledo
+  state: OH
+  categories:
+  - vinyl
+  url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  series_id: record-riot-toledo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  event_type: show
+  venue: Franklin Park Mall
+  organizer: Record Riots
+  zip: '43608'
+- name: Harrisonburg Record Riot (Holiday Expo)
+  start_date: '2026-12-19'
+  end_date: '2026-12-19'
+  city: Harrisonburg
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-harrisonburg
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '22803'
+- name: Record Riot (Buffalo)
+  start_date: '2027-01-02'
+  end_date: '2027-01-02'
+  city: Buffalo
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  series_id: record-riot-buffalo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  event_type: show
+  venue: Knights Columbus Hall
+  organizer: Record Riots
+  zip: '14204'
+- name: Record Riot (Rochester)
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Rochester
+  state: NY
+  categories:
+  - vinyl
+  url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  series_id: record-riot-rochester
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  event_type: show
+  venue: RIT Inn & Conference Center
+  organizer: Record Riots
+  zip: '14613'
+- name: Record Riot (Leesport)
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Leesport
+  state: PA
+  categories:
+  - vinyl
+  url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  series_id: record-riot-leesport
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  event_type: show
+  venue: Leesport Farmers Market
+  organizer: Record Riots
+  zip: '19533'
+- name: Record Riot (Gaithersburg)
+  start_date: '2027-01-03'
+  end_date: '2027-01-03'
+  city: Gaithersburg
+  state: MD
+  categories:
+  - vinyl
+  url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  series_id: record-riot-gaithersburg
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
+  event_type: show
+  venue: DoubleTree by Hilton Washington DC North/Gaithersburg
+  organizer: Record Riots
+  zip: '20877'
+- name: Richmond Record Riot
+  start_date: '2027-01-16'
+  end_date: '2027-01-16'
+  city: Richmond
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-richmond
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '23218'
+- name: Fredericksburg Record Riot
+  start_date: '2027-01-17'
+  end_date: '2027-01-17'
+  city: Fredericksburg
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-fredericksburg
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '22402'
+- name: Fairfax Record Riot (MLK Day Special)
+  start_date: '2027-01-18'
+  end_date: '2027-01-18'
+  city: Fairfax
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-fairfax
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '22034'
+- name: Record Roundup in Aggieland
+  start_date: '2027-01-24'
+  end_date: '2027-01-24'
+  city: College Station
+  state: TX
+  categories:
+  - vinyl
+  url: https://record-roundup.com
+  series_id: record-roundup-aggieland
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://record-roundup.com
+  event_type: show
+  venue: Hilton College Station & Conference Center
+  address: 801 University Dr E
+  zip: '77840'
+  organizer: Record Roundup in Aggieland
+- name: Orlando 3 Day International Record Convention
+  start_date: '2027-01-29'
+  end_date: '2027-01-31'
+  city: Orlando
+  state: FL
+  categories:
+  - vinyl
+  url: https://orlandorecordshow.com
+  series_id: orlando-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://orlandorecordshow.com
+  event_type: show
+  venue: Central Florida Fairgrounds
+  admission: Fri $20 (good all 3 days); Sat $5; Sun $5, or $10 for 8am early entry
+  organizer: Matt and Jeff's Records
+  zip: '32812'
+- name: Glass City Record Show
+  start_date: '2027-02-14'
+  end_date: '2027-02-14'
+  city: Toledo
+  state: OH
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/glass-city-record-show
+  series_id: glass-city-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/glass-city-record-show
+  event_type: show
+  venue: The Stranahan
+  address: 4645 Heatherdowns Blvd
+  zip: '43614'
+  admission: General admission $2
+  organizer: FTR Vinyl
+- name: Colorado Springs Record Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Colorado Springs
+  state: CO
+  categories:
+  - vinyl
+  url: https://coloradorecordshow.com
+  series_id: colorado-springs-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://coloradorecordshow.com
+  event_type: show
+  venue: The Antlers Hotel
+  address: 4 South Cascade Ave.
+  zip: '80903'
+  admission: Early bird $13 (9 AM); general $5 (10 AM-4 PM); free parking
+- name: Fort Wayne Record Show
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Fort Wayne
+  state: IN
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/fort-wayne-record-show
+  series_id: fort-wayne-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/fort-wayne-record-show
+  event_type: show
+  venue: Classic Cafe Catering & Event Center
+  address: 4832 Hillegas Road
+  zip: '46818'
+  admission: Early (9-10 a.m.) $5; general (10 a.m.-3 p.m.) free
+  organizer: FTR Vinyl
+- name: Fairfax Record Riot
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Fairfax
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-fairfax
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '22034'
+- name: Bloomington Music Expo
+  start_date: '2027-04-03'
+  end_date: '2027-04-03'
+  city: Bloomington
+  state: IN
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/bloomington-music-expo
+  series_id: bloomington-music-expo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/bloomington-music-expo
+  event_type: show
+  venue: Switchyard Park Pavilion
+  address: 1601 S. Rogers St.
+  zip: '47403'
+  admission: Early (9-10 a.m.) $7; general (10 a.m.-4 p.m.) $2; 12 and under free
+  organizer: FTR Vinyl
+- name: Williamsburg Record Riot
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: Williamsburg
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-williamsburg
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '23186'
+- name: Evansville Record Show
+  start_date: '2027-04-11'
+  end_date: '2027-04-11'
+  city: Evansville
+  state: IN
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/evansville-record-show
+  series_id: evansville-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/evansville-record-show
+  event_type: show
+  venue: Old National Events Plaza
+  address: 715 Locust St.
+  zip: '47708'
+  admission: Early (9-10 a.m.) $7; general (10 a.m.-4 p.m.) $2; 12 and under free
+  organizer: FTR Vinyl
+- name: Richmond Record Riot
+  start_date: '2027-04-11'
+  end_date: '2027-04-11'
+  city: Richmond
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-richmond
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '23218'
+- name: Detroit Vinylfest
+  start_date: '2027-05-02'
+  end_date: '2027-05-02'
+  city: Detroit
+  state: MI
+  categories:
+  - vinyl
+  - multi
+  url: https://detroitvinylfest.com/
+  series_id: detroit-vinylfest
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://detroitvinylfest.com/
+  event_type: show
+  venue: Eastern Market
+  organizer: Detroit Vinylfest
+  zip: '48208'
+- name: Glass City Record Show
+  start_date: '2027-05-16'
+  end_date: '2027-05-16'
+  city: Toledo
+  state: OH
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/glass-city-record-show
+  series_id: glass-city-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/glass-city-record-show
+  event_type: show
+  venue: The Stranahan
+  address: 4645 Heatherdowns Blvd
+  zip: '43614'
+  admission: General admission $2
+  organizer: FTR Vinyl
+- name: Orlando Record Show
+  start_date: '2027-06-27'
+  end_date: '2027-06-27'
+  city: Orlando
+  state: FL
+  categories:
+  - vinyl
+  url: https://orlandorecordshow.com
+  series_id: orlando-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://orlandorecordshow.com
+  event_type: show
+  venue: Central Florida Fairgrounds
+  organizer: Matt and Jeff's Records
+  zip: '32812'
+- name: Nashville Record Convention
+  start_date: '2027-07-09'
+  end_date: '2027-07-10'
+  city: Nashville
+  state: TN
+  categories:
+  - vinyl
+  url: https://nashvillerecordconvention.com
+  series_id: nashville-record-convention
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://nashvillerecordconvention.com
+  event_type: show
+  venue: Nashville Fairgrounds
+  address: 401 Wingrove St
+  zip: '37203'
+  admission: $20 early admission Friday (good 2 days); $5 general Saturday only
+- name: Fort Wayne Record Show
+  start_date: '2027-07-25'
+  end_date: '2027-07-25'
+  city: Fort Wayne
+  state: IN
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/fort-wayne-record-show
+  series_id: fort-wayne-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/fort-wayne-record-show
+  event_type: show
+  venue: Classic Cafe Catering & Event Center
+  address: 4832 Hillegas Road
+  zip: '46818'
+  admission: Early (9-10 a.m.) $5; general (10 a.m.-3 p.m.) free
+  organizer: FTR Vinyl
+- name: Glass City Record Show
+  start_date: '2027-08-08'
+  end_date: '2027-08-08'
+  city: Toledo
+  state: OH
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/glass-city-record-show
+  series_id: glass-city-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/glass-city-record-show
+  event_type: show
+  venue: The Stranahan
+  address: 4645 Heatherdowns Blvd
+  zip: '43614'
+  admission: General admission $2
+  organizer: FTR Vinyl
+- name: Bloomington Music Expo
+  start_date: '2027-10-02'
+  end_date: '2027-10-02'
+  city: Bloomington
+  state: IN
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/bloomington-music-expo
+  series_id: bloomington-music-expo
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/bloomington-music-expo
+  event_type: show
+  venue: Switchyard Park Pavilion
+  address: 1601 S. Rogers St.
+  zip: '47403'
+  organizer: FTR Vinyl
+- name: Evansville Record Show
+  start_date: '2027-10-10'
+  end_date: '2027-10-10'
+  city: Evansville
+  state: IN
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/evansville-record-show
+  series_id: evansville-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/evansville-record-show
+  event_type: show
+  organizer: FTR Vinyl
+  zip: '47701'
+- name: Fairfax Record Riot
+  start_date: '2027-10-17'
+  end_date: '2027-10-17'
+  city: Fairfax
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-fairfax
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '22034'
+- name: Fort Wayne Record Show
+  start_date: '2027-10-24'
+  end_date: '2027-10-24'
+  city: Fort Wayne
+  state: IN
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/fort-wayne-record-show
+  series_id: fort-wayne-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/fort-wayne-record-show
+  event_type: show
+  venue: Classic Cafe Catering & Event Center
+  address: 4832 Hillegas Road
+  zip: '46818'
+  admission: Early (9-10 a.m.) $5; general (10 a.m.-3 p.m.) free
+  organizer: FTR Vinyl
+- name: Orlando Record Show
+  start_date: '2027-10-31'
+  end_date: '2027-10-31'
+  city: Orlando
+  state: FL
+  categories:
+  - vinyl
+  url: https://orlandorecordshow.com
+  series_id: orlando-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://orlandorecordshow.com
+  event_type: show
+  venue: Central Florida Fairgrounds
+  organizer: Matt and Jeff's Records
+  zip: '32812'
+- name: Glass City Record Show
+  start_date: '2027-11-07'
+  end_date: '2027-11-07'
+  city: Toledo
+  state: OH
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/glass-city-record-show
+  series_id: glass-city-record-show
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://ftrvinyl.com/glass-city-record-show
+  event_type: show
+  venue: The Stranahan
+  address: 4645 Heatherdowns Blvd
+  zip: '43614'
+  admission: General admission $2
+  organizer: FTR Vinyl
+- name: Richmond Record Riot
+  start_date: '2027-11-20'
+  end_date: '2027-11-20'
+  city: Richmond
+  state: VA
+  categories:
+  - vinyl
+  url: https://www.recordriots.com/record-riot-calendar/
+  series_id: record-riot-richmond
+  last_verified: '2026-12-04'
+  source: seed
+  source_url: https://www.recordriots.com/record-riot-calendar/
+  event_type: show
+  organizer: Record Riots
+  zip: '23218'

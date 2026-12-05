@@ -1,0 +1,6 @@
+# FAKE data for local development and tests only (build_db.py --sample). Never baked into the Docker image.
+- {name: "Sample Record Fair", start_date: 2026-12-12, end_date: 2026-12-13, venue: "Sample Hall", city: Chicago, state: IL, zip: "60601", categories: [vinyl], admission: "$5", table_count: 120, organizer: "Sample Promoter", url: "https://example.com/a", source: sample}
+- {name: "Sample CD and Tape Expo", start_date: 2026-12-05, end_date: 2026-12-06, venue: "Sample Expo Center", city: Columbus, state: OH, zip: "43215", categories: [cds], admission: "Free", url: "https://example.com/b", source: sample}
+- {name: "Sample Audio and Vinyl Con", start_date: 2026-12-19, end_date: 2026-12-19, venue: "Sample Armory", city: Austin, state: TX, zip: "78701", categories: [audio, vinyl, multi], table_count: 60, url: "https://example.com/c", source: sample}
+- {name: "Sample Memorabilia Show", start_date: 2026-11-14, end_date: 2026-11-15, venue: "Sample Fairgrounds", city: Denver, state: CO, zip: "80202", categories: [cds, memorabilia], url: "https://example.com/d", source: sample}
+- {name: "Sample Live Record Auction", event_type: auction, start_date: 2026-12-10, end_date: 2026-12-10, venue: "Sample Auction House", city: Chicago, state: IL, zip: "60601", categories: [vinyl, memorabilia], url: "https://example.com/e", source: sample}
