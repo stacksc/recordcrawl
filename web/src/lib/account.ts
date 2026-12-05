@@ -12,6 +12,8 @@ let prefs: { zip: string | null; radius: number | null } | null = null;
 const m = /#cc_token=([\w-]+)/.exec(location.hash);
 if (m) { localStorage.setItem(TK, m[1]); history.replaceState(null, "", location.pathname + location.search); }
 
+export const RADII = [25, 50, 100, 250, 500];
+export const snapRadius = (r: number | null | undefined, d: number) => (r ? RADII.reduce((a, b) => (Math.abs(b - r) < Math.abs(a - r) ? b : a)) : d);
 export const connectUrl = `${HUB}/connect?site=${SITE}`;
 export const hasToken = () => !!localStorage.getItem(TK);
 const notify = () => subs.forEach((f) => f());

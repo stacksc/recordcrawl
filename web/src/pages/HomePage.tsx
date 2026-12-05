@@ -6,19 +6,20 @@ import { ShowCard } from "../components/ShowCard";
 import { ClearableInput } from "../components/ClearableInput";
 import { LocateButton } from "../components/LocateButton";
 import { api, CATEGORY_LABELS, dateRange, qs } from "../lib/api";
-import { useAccount } from "../lib/account";
+import { snapRadius, useAccount } from "../lib/account";
 
 export function HomePage() {
   const nav = useNavigate();
   const [near, setNear] = useState(() => localStorage.getItem("near") ?? "");
   const [applied, setApplied] = useState(near);
   const acct = useAccount();
+  const homeRadius = snapRadius(acct.prefs?.radius, 250);
   useEffect(() => { const z = acct.prefs?.zip; if (z && !localStorage.getItem("near")) { setNear(z); setApplied(z); } }, [acct.prefs?.zip]);
   const stats = useQuery({ queryKey: ["stats"], queryFn: api.stats });
   const wk = useQuery({ queryKey: ["weekend", applied], queryFn: () => api.weekend(applied), enabled: !!applied });
   const soon = useQuery({
-    queryKey: ["soon", applied], enabled: !!applied,
-    queryFn: ({ signal }) => api.search(qs({ near: applied, radius: 250, limit: 6, sort: "date" }), signal),
+    queryKey: ["soon", applied, homeRadius], enabled: !!applied,
+    queryFn: ({ signal }) => api.search(qs({ near: applied, radius: homeRadius, limit: 6, sort: "date" }), signal),
   });
   const states = useQuery({ queryKey: ["states"], queryFn: api.states });
   const next = useQuery({ queryKey: ["next"], queryFn: ({ signal }) => api.search(qs({ limit: 9, sort: "date" }), signal), enabled: !applied });
@@ -56,7 +57,7 @@ export function HomePage() {
                 : <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{wk.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}
               <div className="mb-3 mt-8 flex items-end justify-between">
                 <h2 className="text-lg font-semibold">Coming up within 250 miles</h2>
-                <Link className="text-sm text-rose-300 hover:underline" to={`/search?near=${encodeURIComponent(applied)}&radius=250`}>See all {soon.data ? soon.data.total : ""} →</Link>
+                <Link className="text-sm text-rose-300 hover:underline" to={`/search?near=${encodeURIComponent(applied)}&radius=${homeRadius}`}>See all {soon.data ? soon.data.total : ""} →</Link>
               </div>
               {soon.data && soon.data.hits.length === 0 && <p className="text-zinc-400">Nothing within 250 miles yet. <Link className="text-rose-300" to="/search">Search the whole country</Link>.</p>}
               {soon.data && soon.data.hits.length > 0 && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{soon.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}

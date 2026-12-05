@@ -1,4 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
+import { StarButton } from "../components/StarButton";
 import { CalendarDays, CalendarPlus, ExternalLink, MapPin, Share2, Ticket } from "lucide-react";
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
@@ -32,7 +33,7 @@ export function ShowPage() {
       <article className="space-y-4">
         <Link to="/search" className="text-sm text-rose-300 hover:underline">← All shows</Link>
         {s.event_type === "auction" && <span className="rounded-full bg-cyan-500/20 px-2 py-0.5 text-xs font-medium text-cyan-200">Auction</span>}
-        <h1 className="text-3xl font-bold tracking-tight">{s.name}</h1>
+        <div className="flex items-start justify-between gap-3"><h1 className="text-3xl font-bold tracking-tight">{s.name}</h1><StarButton s={s} /></div>
         {s.event_status !== "scheduled" && <p className="rounded bg-red-500/15 p-2 text-sm font-semibold uppercase text-red-300">{s.event_status}</p>}
         <ul className="space-y-2 text-zinc-300">
           <li className="flex gap-2"><CalendarDays size={18} className="mt-0.5 text-rose-400" /> {dateRange(s.start_date, s.end_date)}</li>
