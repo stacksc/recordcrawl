@@ -1,16 +1,19 @@
 import { useQuery } from "@tanstack/react-query";
 import { Search } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ShowCard } from "../components/ShowCard";
 import { ClearableInput } from "../components/ClearableInput";
 import { LocateButton } from "../components/LocateButton";
 import { api, CATEGORY_LABELS, dateRange, qs } from "../lib/api";
+import { useAccount } from "../lib/account";
 
 export function HomePage() {
   const nav = useNavigate();
   const [near, setNear] = useState(() => localStorage.getItem("near") ?? "");
   const [applied, setApplied] = useState(near);
+  const acct = useAccount();
+  useEffect(() => { const z = acct.prefs?.zip; if (z && !localStorage.getItem("near")) { setNear(z); setApplied(z); } }, [acct.prefs?.zip]);
   const stats = useQuery({ queryKey: ["stats"], queryFn: api.stats });
   const wk = useQuery({ queryKey: ["weekend", applied], queryFn: () => api.weekend(applied), enabled: !!applied });
   const soon = useQuery({
