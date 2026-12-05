@@ -261,6 +261,20 @@ def search(
         "category": [(c, cats[c]) for c in CATEGORIES if cats[c]],
     }
     notice = None
+    st = state_abbrev(state)
+    if not items and st and not center and not q and not city and not category and when == "upcoming":
+        # An empty state: say so, and show the nearest listed shows instead of a dead end.
+        with db() as conn:
+            c = conn.execute("SELECT avg(lat) lat, avg(lon) lon FROM zips WHERE state_abbrev=?", (st,)).fetchone()
+        if c and c["lat"] is not None:
+            lo, _ = date_window(when, date_from, date_to)
+            near_items = sorted(((r, haversine_mi(c["lat"], c["lon"], r["lat"], r["lon"])) for r in all_shows() if r["end_date"] >= (lo or "")),
+                                key=lambda x: x[1])[:6]
+            name = STATES.get(st, st)
+            notice = (f"No confirmed shows in {name} yet. We only list dates we've seen on an organizer's page, and many promoters haven't posted 2027 dates. "
+                      f"Here are the nearest listed shows.")
+            return SearchResults(total=len(near_items), center=None, radius_mi=None, hits=[to_show(r, d) for r, d in near_items],
+                                 map_hits=[to_show(r, d) for r, d in near_items], notice=notice, facets=facets)
     if not items:
         notice = (f"No shows within {radius:g} miles of {center.label} in this window. Try a bigger radius or dates."
                   if center else "No shows match. Try fewer filters.")
