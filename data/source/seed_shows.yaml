@@ -129,6 +129,22 @@
   organizer: Midwest Music Marketplace
   source: seed
   source_url: https://midwestmusicmarketplace.com/events/
+- name: Carolinas Music Collectors Show
+  start_date: '2026-12-12'
+  end_date: '2026-12-12'
+  city: Charlotte
+  state: NC
+  categories:
+  - vinyl
+  url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  series_id: carolinas-music-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: SpringHill Suites (Ballantyne)
+  address: 12325 Johnston Rd
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  zip: '28204'
 - name: The Westchester Record Riot
   start_date: '2026-12-13'
   end_date: '2026-12-13'
@@ -186,6 +202,39 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
   admission: $2 from 10 AM; early $5 (8 AM)
+- name: Metro East Record Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Collinsville
+  state: IL
+  categories:
+  - vinyl
+  url: https://ftrvinyl.com/event/metroeast/
+  series_id: ftr-vinyl-metro-east
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: American Legion Post 365
+  address: 1022 Vandalia
+  zip: '62234'
+  organizer: FTR Vinyl
+  source: seed
+  source_url: https://ftrvinyl.com/event/metroeast/
+- name: Triangle Music Collectors Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Raleigh
+  state: NC
+  categories:
+  - vinyl
+  url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  series_id: triangle-music-collectors-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Hampton Inn (Crabtree Valley)
+  address: 3920 Arrow Dr
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  zip: '27608'
 - name: The Harrisonburg Record Riot (Holiday Expo)
   start_date: '2026-12-19'
   end_date: '2026-12-19'
@@ -222,6 +271,24 @@
   source_url: https://arbutusrecordshow.net/
   series_id: arbutus-record-show
   zip: '21227'
+- name: Des Plaines Record Show
+  start_date: '2026-12-27'
+  end_date: '2026-12-27'
+  city: Des Plaines
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-des-plaines
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: River Rand Bowl
+  address: 191 S River Rd
+  zip: '60016'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  admission: Free
 - name: The Buffalo Record Riot (Holiday Special)
   start_date: '2027-01-02'
   end_date: '2027-01-02'
@@ -711,6 +778,23 @@
   admission: $5; early $10 at 8 AM; 9:30 AM-3:30 PM
   source: seed
   source_url: https://www.recordriots.com/worcester-ma/
+- name: DuPage Record Show
+  start_date: '2027-01-31'
+  end_date: '2027-01-31'
+  city: Downers Grove
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-downers-grove
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: American Legion Post 80
+  address: 4000 Saratoga Avenue
+  zip: '60515'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: Record Rager
   start_date: '2027-02-06'
   end_date: '2027-02-06'
@@ -840,6 +924,23 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/frederick-md/
+- name: Roundhouse Record Show
+  start_date: '2027-02-20'
+  end_date: '2027-02-20'
+  city: Aurora
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-aurora
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Two Brothers Roundhouse
+  address: 205 North Broadway
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  zip: '60502'
 - name: The Bel Air Record Riot
   start_date: '2027-02-21'
   end_date: '2027-02-21'
@@ -897,6 +998,39 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
   admission: $2 from 10 AM; early $5 (8 AM)
+- name: Milwaukee Record Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Brookfield
+  state: WI
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-milwaukee
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Sheraton Milwaukee Brookfield Hotel
+  address: 375 S Moorland Rd
+  zip: '53005'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+- name: Clemmons Record Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Clemmons
+  state: NC
+  categories:
+  - vinyl
+  url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  series_id: clemmons-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Village Inn Event Center
+  address: 6205 Ramada Dr
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  zip: '27012'
 - name: Warren Record Show
   start_date: '2027-02-28'
   end_date: '2027-02-28'
@@ -1046,6 +1180,22 @@
   table_count: 65
   source_url: https://recordshowsofamerica.com/
   zip: '32202'
+- name: The Wilson Record Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Wilson
+  state: NC
+  categories:
+  - vinyl
+  url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  series_id: wilson-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Connect Church Activity Building
+  address: 4865 Nash St NW
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  zip: '27893'
 - name: Fort Wayne Record Show
   start_date: '2027-03-14'
   end_date: '2027-03-14'
@@ -1154,6 +1304,23 @@
   admission: Free; 12 noon-5 PM
   source: seed
   source_url: https://www.recordriots.com/albany-ny-vinyl-slam-swap/
+- name: Sioux City Record Show
+  start_date: '2027-03-20'
+  end_date: '2027-03-20'
+  city: Sioux City
+  state: IA
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-sioux-city
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Hard Rock Hotel & Casino Sioux City (Encore Hall)
+  address: 111 Third Street
+  zip: '51101'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: The Cleveland Record Riot (South)
   start_date: '2027-03-21'
   end_date: '2027-03-21'
@@ -1244,6 +1411,22 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/utica-ny/
+- name: Leland Record Show
+  start_date: '2027-04-10'
+  end_date: '2027-04-10'
+  city: Leland
+  state: NC
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/latest-show-updates/
+  series_id: leland-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Brunswick Beer and Cider
+  address: 1313 South Dickinson Dr
+  source: listing
+  source_url: https://recordshowsofamerica.com/latest-show-updates/
+  zip: '28451'
 - name: Evansville Record Show
   start_date: '2027-04-11'
   end_date: '2027-04-11'
@@ -1296,6 +1479,23 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '48103'
   admission: $4 from 10 AM; early $15 (8-10 AM)
+- name: DuPage Record Show
+  start_date: '2027-04-11'
+  end_date: '2027-04-11'
+  city: Downers Grove
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-downers-grove
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: American Legion Post 80
+  address: 4000 Saratoga Avenue
+  zip: '60515'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: Record Rager
   start_date: '2027-04-17'
   end_date: '2027-04-17'
@@ -1351,6 +1551,23 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
   admission: $2 from 10 AM; early $5 (8 AM)
+- name: Roundhouse Record Show
+  start_date: '2027-04-24'
+  end_date: '2027-04-24'
+  city: Aurora
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-aurora
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Two Brothers Roundhouse
+  address: 205 North Broadway
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  zip: '60502'
 - name: Warren Record Show
   start_date: '2027-04-25'
   end_date: '2027-04-25'
@@ -1368,6 +1585,23 @@
   zip: '48090'
   admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
   address: 2590 Schoenherr Rd
+- name: Milwaukee Record Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Brookfield
+  state: WI
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-milwaukee
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Sheraton Milwaukee Brookfield Hotel
+  address: 375 S Moorland Rd
+  zip: '53005'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: The South Street Record Riot (Spring Fest)
   start_date: '2027-05-01'
   end_date: '2027-05-01'
@@ -1537,6 +1771,23 @@
   organizer: Music Expos
   table_count: 60
   zip: 01813
+- name: DuPage Record Show
+  start_date: '2027-05-23'
+  end_date: '2027-05-23'
+  city: Downers Grove
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-downers-grove
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: American Legion Post 80
+  address: 4000 Saratoga Avenue
+  zip: '60515'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: The Woodstock Vinyl Slam
   start_date: '2027-05-29'
   end_date: '2027-05-29'
@@ -1556,6 +1807,39 @@
   admission: Free; 10 AM-5 PM
   source: seed
   source_url: https://www.recordriots.com/woodstock-ny-2/
+- name: Milwaukee Record Show
+  start_date: '2027-06-06'
+  end_date: '2027-06-06'
+  city: Brookfield
+  state: WI
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-milwaukee
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Sheraton Milwaukee Brookfield Hotel
+  address: 375 S Moorland Rd
+  zip: '53005'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+- name: Clemmons Record Show
+  start_date: '2027-06-13'
+  end_date: '2027-06-13'
+  city: Clemmons
+  state: NC
+  categories:
+  - vinyl
+  url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  series_id: clemmons-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Village Inn Event Center
+  address: 6205 Ramada Dr
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  zip: '27012'
 - name: Music Expos Salem NH Record Show
   start_date: '2027-06-26'
   end_date: '2027-06-26'
@@ -1663,6 +1947,22 @@
   zip: '63112'
   admission: $3; early $5 (8:30 AM)
   table_count: 82
+- name: The Wilson Record Show
+  start_date: '2027-07-17'
+  end_date: '2027-07-17'
+  city: Wilson
+  state: NC
+  categories:
+  - vinyl
+  url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  series_id: wilson-record-show
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Connect Church Activity Building
+  address: 4865 Nash St NW
+  source: listing
+  source_url: https://vinyltimes.com/vinyl-record-shows-calendar/
+  zip: '27893'
 - name: Ann Arbor Monster Record & CD Show
   start_date: '2027-07-18'
   end_date: '2027-07-18'
@@ -1737,6 +2037,23 @@
   zip: '43614'
   admission: General admission $2
   organizer: FTR Vinyl
+- name: Roundhouse Record Show
+  start_date: '2027-08-14'
+  end_date: '2027-08-14'
+  city: Aurora
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-aurora
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Two Brothers Roundhouse
+  address: 205 North Broadway
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  zip: '60502'
 - name: Kalamazoo Record & CD Show
   start_date: '2027-08-15'
   end_date: '2027-08-15'
@@ -1756,6 +2073,23 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
   admission: $2 from 10 AM; early $5 (8 AM)
+- name: Milwaukee Record Show
+  start_date: '2027-08-15'
+  end_date: '2027-08-15'
+  city: Brookfield
+  state: WI
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-milwaukee
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Sheraton Milwaukee Brookfield Hotel
+  address: 375 S Moorland Rd
+  zip: '53005'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: Record Rager
   start_date: '2027-08-28'
   end_date: '2027-08-28'
@@ -1773,6 +2107,23 @@
   admission: Small door fee; early-bird tickets
   organizer: Record Rager
   zip: '45422'
+- name: Sioux City Record Show
+  start_date: '2027-08-28'
+  end_date: '2027-08-28'
+  city: Sioux City
+  state: IA
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-sioux-city
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Hard Rock Hotel & Casino Sioux City (Encore Hall)
+  address: 111 Third Street
+  zip: '51101'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: The Red Bank Record Riot
   start_date: '2027-09-12'
   end_date: '2027-09-12'
@@ -1847,6 +2198,23 @@
   zip: '48090'
   admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
   address: 2590 Schoenherr Rd
+- name: DuPage Record Show
+  start_date: '2027-09-26'
+  end_date: '2027-09-26'
+  city: Downers Grove
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-downers-grove
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: American Legion Post 80
+  address: 4000 Saratoga Avenue
+  zip: '60515'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: WFMU Record Fair
   start_date: '2027-10-01'
   end_date: '2027-10-03'
@@ -1915,6 +2283,23 @@
   admission: $5 cash; early bird $10 from 9am
   organizer: Music Expos
   table_count: 40
+- name: Roundhouse Record Show
+  start_date: '2027-10-16'
+  end_date: '2027-10-16'
+  city: Aurora
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-aurora
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Two Brothers Roundhouse
+  address: 205 North Broadway
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  zip: '60502'
 - name: Fairfax Record Riot
   start_date: '2027-10-17'
   end_date: '2027-10-17'
@@ -1966,6 +2351,23 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '48103'
   admission: $4 from 10 AM; early $15 (8-10 AM)
+- name: Milwaukee Record Show
+  start_date: '2027-10-17'
+  end_date: '2027-10-17'
+  city: Brookfield
+  state: WI
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-milwaukee
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Sheraton Milwaukee Brookfield Hotel
+  address: 375 S Moorland Rd
+  zip: '53005'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: Fort Wayne Record Show
   start_date: '2027-10-24'
   end_date: '2027-10-24'
@@ -2076,6 +2478,23 @@
   zip: '48151'
   admission: $3 from 10 AM; early $15 (8 AM)
   table_count: 62
+- name: DuPage Record Show
+  start_date: '2027-11-14'
+  end_date: '2027-11-14'
+  city: Downers Grove
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-downers-grove
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: American Legion Post 80
+  address: 4000 Saratoga Avenue
+  zip: '60515'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: Richmond Record Riot
   start_date: '2027-11-20'
   end_date: '2027-11-20'
@@ -2128,6 +2547,23 @@
   zip: '21794'
   source: seed
   source_url: https://www.recordriots.com/howard-county-record-riot-md/
+- name: Sioux City Record Show
+  start_date: '2027-12-04'
+  end_date: '2027-12-04'
+  city: Sioux City
+  state: IA
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-sioux-city
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Hard Rock Hotel & Casino Sioux City (Encore Hall)
+  address: 111 Third Street
+  zip: '51101'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
 - name: Warren Record Show
   start_date: '2027-12-05'
   end_date: '2027-12-05'
@@ -2145,6 +2581,23 @@
   zip: '48090'
   admission: $3 (10 AM-4 PM); early $15 (8-10 AM)
   address: 2590 Schoenherr Rd
+- name: Roundhouse Record Show
+  start_date: '2027-12-11'
+  end_date: '2027-12-11'
+  city: Aurora
+  state: IL
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-aurora
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Two Brothers Roundhouse
+  address: 205 North Broadway
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  zip: '60502'
 - name: Kalamazoo Record & CD Show
   start_date: '2027-12-12'
   end_date: '2027-12-12'
@@ -2164,3 +2617,20 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
   admission: $2 from 10 AM; early $5 (8 AM)
+- name: Milwaukee Record Show
+  start_date: '2027-12-12'
+  end_date: '2027-12-12'
+  city: Brookfield
+  state: WI
+  categories:
+  - vinyl
+  url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
+  series_id: midwest-music-marketplace-milwaukee
+  last_verified: '2026-12-05'
+  event_type: show
+  venue: Sheraton Milwaukee Brookfield Hotel
+  address: 375 S Moorland Rd
+  zip: '53005'
+  organizer: Midwest Music Marketplace
+  source: seed
+  source_url: https://midwestmusicmarketplace.com/2026/11/22/get-set-for-december-weekends-that-rock/
