@@ -71,6 +71,6 @@ input, button, textarea { font: inherit; }
   mix-blend-mode: screen; animation: sheen 9s ease-in-out infinite alternate; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes sheen { from { opacity: .55; } to { opacity: 1; } }
-.vinyl-hero { --s: 300px; position: absolute; top: 3rem; right: -130px; z-index: 0; pointer-events: none; opacity: .4; }
-@media (min-width: 1536px) { .vinyl-hero { --s: 460px; top: 2rem; right: -120px; opacity: .95; } }
+.vinyl-hero { --s: 150px; position: absolute; top: 4.5rem; right: 1.25rem; z-index: 0; pointer-events: none; opacity: .4; }
+@media (min-width: 1536px) { .vinyl-hero { --s: 240px; top: 3.5rem; right: 3rem; opacity: .95; } }
 @media (prefers-reduced-motion: reduce) { .vinyl-disc, .vinyl-sheen { animation: none; } }
