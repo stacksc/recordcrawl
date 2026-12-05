@@ -37,54 +37,6 @@
   source: seed
   source_url: https://midwestmusicmarketplace.com/events/
   zip: '51101'
-- name: Record Riot (Plainville)
-  start_date: '2026-12-06'
-  end_date: '2026-12-06'
-  city: Plainville
-  state: CT
-  categories:
-  - vinyl
-  url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  series_id: record-riot-plainville
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  event_type: show
-  venue: Veterans of Foreign Wars
-  organizer: Record Riots
-  zip: '06062'
-- name: Record Riot (Harrisburg)
-  start_date: '2026-12-06'
-  end_date: '2026-12-06'
-  city: Harrisburg
-  state: PA
-  categories:
-  - vinyl
-  url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  series_id: record-riot-harrisburg
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  event_type: show
-  venue: I W Abel Hall
-  organizer: Record Riots
-  zip: '17103'
-- name: Record Riot (Toledo)
-  start_date: '2026-12-06'
-  end_date: '2026-12-06'
-  city: Toledo
-  state: OH
-  categories:
-  - vinyl
-  url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  series_id: record-riot-toledo
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  event_type: show
-  venue: Franklin Park Mall
-  organizer: Record Riots
-  zip: '43608'
 - name: The Harrisburg Record Riot
   start_date: '2026-12-06'
   end_date: '2026-12-06'
@@ -234,21 +186,6 @@
   source_url: https://rerunrecords.com/record-shows/
   zip: '49005'
   admission: $2 from 10 AM; early $5 (8 AM)
-- name: Harrisonburg Record Riot (Holiday Expo)
-  start_date: '2026-12-19'
-  end_date: '2026-12-19'
-  city: Harrisonburg
-  state: VA
-  categories:
-  - vinyl
-  url: https://www.recordriots.com/record-riot-calendar/
-  series_id: record-riot-harrisonburg
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.recordriots.com/record-riot-calendar/
-  event_type: show
-  organizer: Record Riots
-  zip: '22803'
 - name: The Harrisonburg Record Riot (Holiday Expo)
   start_date: '2026-12-19'
   end_date: '2026-12-19'
@@ -285,22 +222,6 @@
   source_url: https://arbutusrecordshow.net/
   series_id: arbutus-record-show
   zip: '21227'
-- name: Record Riot (Buffalo)
-  start_date: '2027-01-02'
-  end_date: '2027-01-02'
-  city: Buffalo
-  state: NY
-  categories:
-  - vinyl
-  url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  series_id: record-riot-buffalo
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  event_type: show
-  venue: Knights Columbus Hall
-  organizer: Record Riots
-  zip: '14204'
 - name: The Buffalo Record Riot (Holiday Special)
   start_date: '2027-01-02'
   end_date: '2027-01-02'
@@ -339,54 +260,6 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/toms-river-nj/
-- name: Record Riot (Rochester)
-  start_date: '2027-01-03'
-  end_date: '2027-01-03'
-  city: Rochester
-  state: NY
-  categories:
-  - vinyl
-  url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  series_id: record-riot-rochester
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  event_type: show
-  venue: RIT Inn & Conference Center
-  organizer: Record Riots
-  zip: '14613'
-- name: Record Riot (Leesport)
-  start_date: '2027-01-03'
-  end_date: '2027-01-03'
-  city: Leesport
-  state: PA
-  categories:
-  - vinyl
-  url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  series_id: record-riot-leesport
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  event_type: show
-  venue: Leesport Farmers Market
-  organizer: Record Riots
-  zip: '19533'
-- name: Record Riot (Gaithersburg)
-  start_date: '2027-01-03'
-  end_date: '2027-01-03'
-  city: Gaithersburg
-  state: MD
-  categories:
-  - vinyl
-  url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  series_id: record-riot-gaithersburg
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.eventbrite.com.au/o/record-riots-17875655772
-  event_type: show
-  venue: DoubleTree by Hilton Washington DC North/Gaithersburg
-  organizer: Record Riots
-  zip: '20877'
 - categories: *id001
   last_verified: '2026-12-04'
   source: seed
@@ -557,21 +430,6 @@
   zip: '63112'
   admission: $3; early $5 (8:30 AM)
   table_count: 82
-- name: Richmond Record Riot
-  start_date: '2027-01-16'
-  end_date: '2027-01-16'
-  city: Richmond
-  state: VA
-  categories:
-  - vinyl
-  url: https://www.recordriots.com/record-riot-calendar/
-  series_id: record-riot-richmond
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.recordriots.com/record-riot-calendar/
-  event_type: show
-  organizer: Record Riots
-  zip: '23218'
 - name: The Richmond Record Riot
   start_date: '2027-01-16'
   end_date: '2027-01-16'
@@ -610,21 +468,6 @@
   source: seed
   source_url: https://nashvillerecordconvention.com/
   zip: '37174'
-- name: Fredericksburg Record Riot
-  start_date: '2027-01-17'
-  end_date: '2027-01-17'
-  city: Fredericksburg
-  state: VA
-  categories:
-  - vinyl
-  url: https://www.recordriots.com/record-riot-calendar/
-  series_id: record-riot-fredericksburg
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.recordriots.com/record-riot-calendar/
-  event_type: show
-  organizer: Record Riots
-  zip: '22402'
 - name: The Burlington Record Riot
   start_date: '2027-01-17'
   end_date: '2027-01-17'
@@ -663,21 +506,6 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/fredericksburg-va/
-- name: Fairfax Record Riot (MLK Day Special)
-  start_date: '2027-01-18'
-  end_date: '2027-01-18'
-  city: Fairfax
-  state: VA
-  categories:
-  - vinyl
-  url: https://www.recordriots.com/record-riot-calendar/
-  series_id: record-riot-fairfax
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://www.recordriots.com/record-riot-calendar/
-  event_type: show
-  organizer: Record Riots
-  zip: '22034'
 - name: The Fairfax Record Riot (MLK Day Special)
   start_date: '2027-01-18'
   end_date: '2027-01-18'
@@ -1745,22 +1573,6 @@
   admission: $5 cash; early bird $10 from 9am
   organizer: Music Expos
   zip: 03079
-- name: Orlando Record Show
-  start_date: '2027-06-27'
-  end_date: '2027-06-27'
-  city: Orlando
-  state: FL
-  categories:
-  - vinyl
-  url: https://orlandorecordshow.com
-  series_id: orlando-record-show
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://orlandorecordshow.com
-  event_type: show
-  venue: Central Florida Fairgrounds
-  organizer: Matt and Jeff's Records
-  zip: '32812'
 - name: Music Expos Smithfield RI Record Show
   start_date: '2027-06-27'
   end_date: '2027-06-27'
@@ -2172,22 +1984,6 @@
   zip: '46818'
   admission: Early (9-10 a.m.) $5; general (10 a.m.-3 p.m.) free
   organizer: FTR Vinyl
-- name: Orlando Record Show
-  start_date: '2027-10-31'
-  end_date: '2027-10-31'
-  city: Orlando
-  state: FL
-  categories:
-  - vinyl
-  url: https://orlandorecordshow.com
-  series_id: orlando-record-show
-  last_verified: '2026-12-04'
-  source: seed
-  source_url: https://orlandorecordshow.com
-  event_type: show
-  venue: Central Florida Fairgrounds
-  organizer: Matt and Jeff's Records
-  zip: '32812'
 - name: Orlando Record & CD Show
   start_date: '2027-10-31'
   end_date: '2027-10-31'
