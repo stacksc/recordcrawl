@@ -1,11 +1,13 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, NavLink, Outlet } from "react-router-dom";
+import { connectUrl, useAccount } from "../lib/account";
 import { api } from "../lib/api";
 
 const nav = ({ isActive }: { isActive: boolean }) => `transition hover:text-white ${isActive ? "text-white" : "text-zinc-400"}`;
 
 export function Layout() {
   const stats = useQuery({ queryKey: ["stats"], queryFn: api.stats });
+  const acct = useAccount();
   const hasAuctions = !!stats.data?.auctions;
   return (
     <div className="relative flex min-h-screen flex-col overflow-x-clip">
@@ -15,13 +17,14 @@ export function Layout() {
           <nav className="flex gap-4 whitespace-nowrap text-sm sm:gap-6">
             <NavLink className={nav} to="/search"><span className="sm:hidden">Shows</span><span className="hidden sm:inline">{hasAuctions ? "Find shows & auctions" : "Find shows"}</span></NavLink>
             <NavLink className={nav} to="/sources">Sources</NavLink>
+            <a className="text-zinc-400 transition hover:text-white" href={acct.connected ? "https://collectandcrawl.cloud/collection.html" : connectUrl}>{acct.connected ? "My account" : "Sign in"}</a>
           </nav>
         </div>
       </header>
       <div className="vinyl vinyl-hero hidden sm:block" aria-hidden><span className="vinyl-disc"><span className="vinyl-label" /></span><span className="vinyl-sheen" /></div>
       <main className="relative z-10 mx-auto w-full max-w-6xl flex-1 px-4 py-6"><Outlet /></main>
       <footer className="py-8 text-center text-xs text-zinc-500">
-        RecordCrawl lists where record fairs and music-collector shows{hasAuctions ? " and auctions" : ""} are. <Link className="text-zinc-400 underline" to="/sources">Sources</Link>. It doesn't sell anything. No accounts, ads or tracking scripts. We count page visits without cookies or personal data, and "Use my location" is used only to find nearby shows. Dates change: confirm with the organizer before you go.
+        RecordCrawl lists where record fairs and music-collector shows{hasAuctions ? " and auctions" : ""} are. <Link className="text-zinc-400 underline" to="/sources">Sources</Link>. It doesn't sell anything. An account is optional (it just saves your ZIP and starred shows). No ads or tracking scripts. We count page visits without cookies or personal data, and "Use my location" is used only to find nearby shows. Dates change: confirm with the organizer before you go.
       </footer>
     </div>
   );
