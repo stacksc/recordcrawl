@@ -11,6 +11,12 @@ export function Layout() {
   const hasAuctions = !!stats.data?.auctions;
   return (
     <div className="relative flex min-h-screen flex-col overflow-x-clip">
+      <div className="border-b border-white/5 bg-black/30 text-xs">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-1.5">
+          <a className="text-zinc-400 transition hover:text-white" href="https://collectandcrawl.cloud">← Collect &amp; Crawl home</a>
+          <a className="text-amber-300 transition hover:text-amber-200" href="https://collectandcrawl.cloud/collection.html">My collection</a>
+        </div>
+      </div>
       <header className="relative z-20">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
           <Link to="/" className="flex shrink-0 items-center gap-2 font-semibold tracking-tight"><span className="vinyl" style={{ "--s": "24px", "--spin": "5s" } as React.CSSProperties} aria-hidden><span className="vinyl-disc"><span className="vinyl-label" /></span><span className="vinyl-sheen" /></span> RecordCrawl</Link>
