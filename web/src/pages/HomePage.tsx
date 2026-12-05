@@ -21,6 +21,10 @@ export function HomePage() {
     queryKey: ["soon", applied, homeRadius], enabled: !!applied,
     queryFn: ({ signal }) => api.search(qs({ near: applied, radius: homeRadius, limit: 6, sort: "date" }), signal),
   });
+  const nearest = useQuery({
+    queryKey: ["nearest", applied], enabled: !!applied && !!soon.data && soon.data.total === 0,
+    queryFn: ({ signal }) => api.search(qs({ near: applied, radius: 1000, limit: 6, sort: "distance" }), signal),
+  });
   const states = useQuery({ queryKey: ["states"], queryFn: api.states });
   const next = useQuery({ queryKey: ["next"], queryFn: ({ signal }) => api.search(qs({ limit: 9, sort: "date" }), signal), enabled: !applied });
   const go = (e: React.FormEvent) => {
@@ -56,10 +60,16 @@ export function HomePage() {
                 ? <p className="text-zinc-400">Nothing within 100 miles this weekend.</p>
                 : <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{wk.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}
               <div className="mb-3 mt-8 flex items-end justify-between">
-                <h2 className="text-lg font-semibold">Coming up within 250 miles</h2>
-                <Link className="text-sm text-rose-300 hover:underline" to={`/search?near=${encodeURIComponent(applied)}&radius=${homeRadius}`}>See all {soon.data ? soon.data.total : ""} →</Link>
+                <h2 className="text-lg font-semibold">Coming up within {homeRadius} miles</h2>
+                {soon.data && soon.data.total > 0 && (<Link className="text-sm text-rose-300 hover:underline" to={`/search?near=${encodeURIComponent(applied)}&radius=${homeRadius}`}>See all {soon.data ? soon.data.total : ""} →</Link>)}
               </div>
-              {soon.data && soon.data.hits.length === 0 && <p className="text-zinc-400">Nothing within 250 miles yet. <Link className="text-rose-300" to="/search">Search the whole country</Link>.</p>}
+              {soon.data && soon.data.hits.length === 0 && (
+                <>
+                  <p className="mb-3 text-zinc-400">Nothing within {homeRadius} miles yet. Here are the closest shows anywhere.</p>
+                  {nearest.data && nearest.data.hits.length > 0 && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{nearest.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}
+                  <p className="mt-3 text-sm"><Link className="text-rose-300" to="/search">Search the whole country</Link></p>
+                </>
+              )}
               {soon.data && soon.data.hits.length > 0 && <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{soon.data.hits.map((s) => <ShowCard key={s.id} s={s} />)}</div>}
             </>
           )}
