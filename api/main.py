@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import json
 import logging
 import os
 import re
@@ -305,10 +306,31 @@ DEFAULT_TITLE = "RecordCrawl: find record fairs near you"
 DEFAULT_DESC = "Find upcoming vinyl record fairs, record shows and music swap meets by ZIP, radius, state and date."
 
 
-def _render_index(path: str, title: str = DEFAULT_TITLE, desc: str = DEFAULT_DESC, status: int = 200) -> HTMLResponse:
+def _event_ld(r: dict) -> dict | None:
+    """schema.org Event for search engines. Only for dates confirmed on the organizer's page; unconfirmed listings are left out."""
+    if r.get("source") == "listing":
+        return None
+    status = {"cancelled": "EventCancelled", "postponed": "EventPostponed"}.get(r.get("event_status"), "EventScheduled")
+    place = {"@type": "Place", "name": r.get("venue") or ", ".join(x for x in (r["city"], r["state_abbrev"]) if x),
+             "address": {"@type": "PostalAddress", "streetAddress": r.get("address") or "", "addressLocality": r["city"], "addressRegion": r["state_abbrev"], "postalCode": r["zip"], "addressCountry": "US"}}
+    if r.get("lat") is not None and r.get("lon") is not None:
+        place["geo"] = {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]}
+    ld = {"@context": "https://schema.org", "@type": "Event", "name": r["name"], "startDate": r["start_date"], "endDate": r["end_date"], "eventStatus": f"https://schema.org/{status}",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": place}
+    if r.get("organizer"):
+        ld["organizer"] = {"@type": "Organization", "name": r["organizer"], **({"url": r["url"]} if r.get("url") else {})}
+    if r.get("description"):
+        ld["description"] = r["description"]
+    return ld
+
+
+
+def _render_index(path: str, title: str = DEFAULT_TITLE, desc: str = DEFAULT_DESC, status: int = 200, ld: dict | None = None) -> HTMLResponse:
     page = (WEB_DIST / "index.html").read_text(encoding="utf-8")
     for key, val in {"__TITLE__": title, "__DESC__": desc, "__URL__": f"{SITE_URL}{path}", "__SITE__": SITE_URL}.items():
         page = page.replace(key, html.escape(val, quote=True))
+    if ld:
+        page = page.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script></head>", 1)
     return HTMLResponse(page, status_code=status)
 
 
@@ -359,5 +381,5 @@ def spa(full_path: str, request: Request):
             if r["id"] == m.group(1):
                 where = ", ".join(x for x in (r["city"], r["state_abbrev"]) if x)
                 return _render_index(path, f"{r['name']} · {where} | RecordCrawl",
-                                     f"{EVENT_TYPES.get(r['event_type'], 'Show')}: {r['start_date']} to {r['end_date']} at {r['venue'] or where}.")
+                                     f"{EVENT_TYPES.get(r['event_type'], 'Show')}: {r['start_date']} to {r['end_date']} at {r['venue'] or where}.", ld=_event_ld(r))
     return _render_index(path, "Not found | RecordCrawl", DEFAULT_DESC, status=404)  # the app shows its own "nothing here" page
