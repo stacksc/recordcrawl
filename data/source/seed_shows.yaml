@@ -14,7 +14,7 @@
   venue: Great Northern Mall
   address: 4954 Great Northern Boulevard
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   admission: $5; early $15 at 10 AM; 11 AM-5 PM
   source: seed
   source_url: https://www.recordriots.com/cleveland-west-oh/
@@ -81,7 +81,7 @@
   venue: IW Abel Banquet Hall
   address: 200 Gibson Street (Steelton)
   organizer: Record Riots
-  table_count: 40 tables of LPs
+  table_count: 40
   zip: '17113'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -100,7 +100,7 @@
   venue: Plainville VFW
   address: 7 Northwest Drive
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '06062'
   admission: $5; early $10 at 8 AM; 9:30 AM-3:30 PM
   source: seed
@@ -119,7 +119,7 @@
   venue: Franklin Park Mall
   address: 5001 Monroe Street
   organizer: Record Riots
-  table_count: 30+ tables of LPs & CDs
+  table_count: 30
   admission: $5; early $15 at 11 AM; 12 noon-5 PM
   source: seed
   source_url: https://www.recordriots.com/toledo-oh/
@@ -138,7 +138,7 @@
   venue: Captain Lawrence Brewing Company
   address: 444 Saw Mill River Rd.
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '10523'
   admission: $5; early $10 at 11 AM; 12 noon-5 PM
   source: seed
@@ -172,7 +172,7 @@
   venue: Horizons Edge Sports Campus
   address: 325 Cornerstone Lane
   organizer: Record Riots
-  table_count: 30+ tables of LPs, CDs & 45s
+  table_count: 30
   zip: '22802'
   admission: Free admission; 9 AM-4 PM
   source: seed
@@ -224,7 +224,7 @@
   venue: The Knights of Columbus
   address: 2735 Union Road
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '14227'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -243,7 +243,7 @@
   venue: American Legion Post 129
   address: 2025 Church Road
   organizer: Record Riots
-  table_count: 42 tables of LPs, CDs & 45s
+  table_count: 42
   zip: 08753
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -328,7 +328,7 @@
   venue: Gaithersburg Doubletree Hotel
   address: 620 Perry Parkway
   organizer: Record Riots
-  table_count: 30+ tables of LPs, CDs & 45s
+  table_count: 30
   zip: '20877'
   admission: $5 all day; 10 AM-4 PM
   source: seed
@@ -347,7 +347,7 @@
   venue: Leesport Farmers Market
   address: 312 Gernants Church Road
   organizer: Record Riots
-  table_count: 35+ tables of LPs, CDs & 45s
+  table_count: 35
   zip: '19533'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -366,7 +366,7 @@
   venue: RIT Inn & Conference Center
   address: 5257 W. Henrietta Street
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '14467'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -385,7 +385,7 @@
   venue: Charles Chrin Community Center
   address: 4100 Green Pond Road
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '18045'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -404,7 +404,7 @@
   venue: Arthur C. Johnson High School cafeteria
   address: 365 Westfield Avenue
   organizer: Record Riots
-  table_count: 50+ tables of LPs, CDs & 45s
+  table_count: 50
   zip: '07066'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -438,7 +438,7 @@
   venue: Stoney Point Fashion Center
   address: 9200 Stoney Point Parkway
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '23235'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -472,7 +472,7 @@
   venue: 'Burlington Lodge #32 F&AM'
   address: 2308 Mount Holly Road
   organizer: Record Riots
-  table_count: 30+ tables of LPs, CDs & 45s
+  table_count: 30
   zip: 08016
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -491,7 +491,7 @@
   venue: American Legion Post 320
   address: 8456 Brock Rd
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '22553'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -525,7 +525,7 @@
   venue: Arlington-Fairfax Elks Lodge
   address: 8421 Arlington Blvd
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '22031'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -544,7 +544,7 @@
   venue: The Shirt Factory
   address: 71 Lawrence Street
   organizer: Record Riots
-  table_count: 15-20 curated tables of vinyl
+  table_count: 15
   zip: '12801'
   admission: Free; 10 AM-5 PM
   source: seed
@@ -563,7 +563,7 @@
   venue: Mahwah Municipal Building
   address: 475 Corporate Drive
   organizer: Record Riots
-  table_count: 35+ tables of LPs, CDs & 45s
+  table_count: 35
   zip: '07430'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -582,7 +582,7 @@
   venue: The Church of the Village
   address: 201 West 13th Street
   organizer: Record Riots
-  table_count: 30+ tables of LPs, CDs & 45s
+  table_count: 30
   zip: '10011'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -618,7 +618,7 @@
   venue: Polish Community Center
   address: 225 Washington Avenue Ext
   organizer: Record Riots
-  table_count: 60+ tables of LPs, CDs & 45s
+  table_count: 60
   zip: '12205'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -654,7 +654,7 @@
   venue: Perry Hi-Way Hose Company
   address: 8281 Oliver Road
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '16509'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -673,7 +673,7 @@
   venue: Exton Hotel & Conference Center
   address: 815 N Pottstown Pike Building A
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '19341'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -692,7 +692,7 @@
   venue: Batavia Downs Casino
   address: 8315 Park Road
   organizer: Record Riots
-  table_count: 35+ tables of LPs, CDs & 45s
+  table_count: 35
   zip: '14020'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -711,7 +711,7 @@
   venue: Auburn Elks
   address: 754 Southbridge Street
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '01501'
   admission: $5; early $10 at 8 AM; 9:30 AM-3:30 PM
   source: seed
@@ -747,7 +747,7 @@
   venue: American Legion
   address: 566 Enfield Street
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: 06082
   admission: $5; early $10 at 8 AM; 9:30 AM-3:30 PM
   source: seed
@@ -766,7 +766,7 @@
   venue: Reverb
   address: 1402 North 9th Street
   organizer: Record Riots
-  table_count: 40 tables of LPs, CDs & 45s
+  table_count: 40
   zip: '19604'
   admission: $5; early $15 at 11 AM; 12 noon-5 PM
   source: seed
@@ -803,7 +803,7 @@
   venue: Pet Shop Bar
   address: 193 Newark Avenue
   organizer: Record Riots
-  table_count: 12 tables of LPs
+  table_count: 12
   zip: '07302'
   admission: Free; 12 noon-6 PM
   source: seed
@@ -840,7 +840,7 @@
   venue: The Frederick Fairgrounds
   address: 797 East Patrick Street
   organizer: Record Riots
-  table_count: 50+ tables of LPs, CDs & 45s
+  table_count: 50
   zip: '21701'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -859,7 +859,7 @@
   venue: The Bel Air Armory
   address: 37 North Main Street
   organizer: Record Riots
-  table_count: 40+ tables
+  table_count: 40
   zip: '21014'
   admission: $5; early $15 at 10 AM; 11 AM-5 PM
   source: seed
@@ -878,7 +878,7 @@
   venue: Saratoga Springs City Center
   address: 522 Broadway
   organizer: Record Riots
-  table_count: 50 tables of LPs, CDs & 45s
+  table_count: 50
   zip: '12866'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -914,7 +914,7 @@
   venue: Hillsborough Municipal Building
   address: 379 South Branch Road
   organizer: Record Riots
-  table_count: 35+ tables of LPs, CDs & 45s
+  table_count: 35
   zip: 08844
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -933,7 +933,7 @@
   venue: The Old Waldorf School
   address: 3074 Crain Highway
   organizer: Record Riots
-  table_count: 35+ tables
+  table_count: 35
   zip: '20601'
   admission: $5; early $15 at 10 AM; 10 AM-4 PM
   source: seed
@@ -985,7 +985,7 @@
   venue: Holiday Inn
   address: 2175 Marlton Pike West
   organizer: Record Riots
-  table_count: 45+ tables of LPs, CDs & 45s
+  table_count: 45
   zip: 08002
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -1004,7 +1004,7 @@
   venue: Foolproof Brewing Company
   address: 800 Union Avenue
   organizer: Record Riots
-  table_count: 45+ tables of LPs, CDs & 45s
+  table_count: 45
   admission: $5; early $10 at 10 AM; 12-6 PM
   source: seed
   source_url: https://www.recordriots.com/wpkns-music-mash/
@@ -1023,7 +1023,7 @@
   venue: Common Roots Albany Outpost
   address: 19 Quackenbush Square
   organizer: Record Riots
-  table_count: 12 tables of vinyl
+  table_count: 12
   zip: '12206'
   admission: Free; 12 noon-5 PM
   source: seed
@@ -1042,7 +1042,7 @@
   venue: Woodside Event Center Gymnasium
   address: 5025 Mill Road
   organizer: Record Riots
-  table_count: 50+ tables of LPs, CDs & 45s
+  table_count: 50
   zip: '44147'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -1079,7 +1079,7 @@
   venue: Grove Street PATH Plaza
   address: 100 Christopher Columbus Blvd.
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '07302'
   admission: Free; 9 AM-5 PM
   source: seed
@@ -1113,7 +1113,7 @@
   venue: Deerfield Volunteer Fire Company
   address: 5476 Trenton Road
   organizer: Record Riots
-  table_count: 40+ dealer tables
+  table_count: 40
   zip: '13502'
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
@@ -1182,7 +1182,7 @@
   venue: Edmond Town Hall
   address: 45 Main Street
   organizer: Record Riots
-  table_count: 30+ tables of LPs & CDs
+  table_count: 30
   admission: $5; early $10 at 9 AM; 10 AM-4:30 PM
   source: seed
   source_url: https://www.recordriots.com/newtown-ct/
@@ -1201,7 +1201,7 @@
   venue: Outdoors in front of Repo Records, South Street
   address: 506 South Street
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '19147'
   admission: Free; 10 AM-6 PM
   source: seed
@@ -1255,7 +1255,7 @@
   venue: Outdoors on Mechanic Street
   address: 7 Mechanic Street
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '07701'
   admission: Free; 10 AM-5 PM
   source: seed
@@ -1293,7 +1293,7 @@
   venue: Station Bar & Curio
   address: 101 Tinker Street
   organizer: Record Riots
-  table_count: 12 curated tables of vinyl
+  table_count: 12
   zip: '12498'
   admission: Free; 10 AM-5 PM
   source: seed
@@ -1434,7 +1434,7 @@
   venue: Outdoors on Mechanic Street
   address: 7 Mechanic Street
   organizer: Record Riots
-  table_count: 40+ tables of LPs, CDs & 45s
+  table_count: 40
   zip: '07701'
   admission: Free; 10 AM-5 PM
   source: seed
@@ -1620,7 +1620,7 @@
   venue: Howard County Fairgrounds (Dining Hall)
   address: 2210 Fairgrounds Road
   organizer: Record Riots
-  table_count: 30+ tables of LPs, CDs, tapes, 45s
+  table_count: 30
   zip: '21794'
   source: seed
   source_url: https://www.recordriots.com/howard-county-record-riot-md/
