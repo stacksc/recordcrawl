@@ -215,6 +215,24 @@
   source: seed
   source_url: https://midwestmusicmarketplace.com/events/
   zip: '53008'
+- name: Kalamazoo Record & CD Show
+  start_date: '2026-12-13'
+  end_date: '2026-12-13'
+  city: Kalamazoo
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-kalamazoo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Kalamazoo County Fairgrounds Expo Center
+  address: 2900 Lake St
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '49005'
 - name: Harrisonburg Record Riot (Holiday Expo)
   start_date: '2026-12-19'
   end_date: '2026-12-19'
@@ -462,6 +480,26 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/palmer-township-pa/
+- name: Jacksonville Record & CD Festival
+  start_date: '2027-01-09'
+  end_date: '2027-01-09'
+  city: Jacksonville
+  state: FL
+  categories:
+  - vinyl
+  - cds
+  url: https://recordshowsofamerica.com/
+  series_id: jacksonville-record-cd-festival
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Ramada Hotel & Conference Center
+  address: Hartley Rd
+  organizer: thatCDguy
+  admission: Free
+  table_count: 65
+  source_url: https://recordshowsofamerica.com/
+  zip: '32202'
 - name: Clark Record Riot
   start_date: '2027-01-10'
   end_date: '2027-01-10'
@@ -481,6 +519,40 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/clark-nj/
+- name: Ann Arbor Monster Record & CD Show
+  start_date: '2027-01-10'
+  end_date: '2027-01-10'
+  city: Ann Arbor
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-ann-arbor
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Weber's Inn
+  address: 3050 Jackson Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48103'
+- name: St. Louis Record Show
+  start_date: '2027-01-10'
+  end_date: '2027-01-10'
+  city: Saint Louis
+  state: MO
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: st-louis-czech-hall-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Czech Hall
+  address: 4690 Lansdowne Ave
+  source_url: https://recordshowsofamerica.com/
+  zip: '63112'
 - name: Richmond Record Riot
   start_date: '2027-01-16'
   end_date: '2027-01-16'
@@ -974,6 +1046,57 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/saratoga-springs-ny/
+- name: Kalamazoo Record & CD Show
+  start_date: '2027-02-21'
+  end_date: '2027-02-21'
+  city: Kalamazoo
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-kalamazoo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Kalamazoo County Fairgrounds Expo Center
+  address: 2900 Lake St
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '49005'
+- name: Warren Record Show
+  start_date: '2027-02-28'
+  end_date: '2027-02-28'
+  city: Warren
+  state: MI
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: warren-elks-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Macomb Elks Club
+  source_url: https://recordshowsofamerica.com/
+  zip: '48090'
+- name: Livonia Record & CD Show
+  start_date: '2027-03-04'
+  end_date: '2027-03-04'
+  city: Livonia
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-livonia
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Monaghan Banquet Center
+  address: 19801 Farmington Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48151'
 - name: Colorado Springs Record Show
   start_date: '2027-03-13'
   end_date: '2027-03-13'
@@ -1029,6 +1152,59 @@
   admission: $5; early $15 at 10 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/waldorf-md/
+- name: Lansing Record & CD Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Okemos
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-lansing
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Okemos Event Center
+  address: 2187 University Park Dr
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48864'
+- name: Greenwood Record Show
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Greenwood
+  state: IN
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: greenwood-vfw-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: VFW 1842
+  source_url: https://recordshowsofamerica.com/
+  zip: '46142'
+- name: Jacksonville Record & CD Festival
+  start_date: '2027-03-13'
+  end_date: '2027-03-13'
+  city: Jacksonville
+  state: FL
+  categories:
+  - vinyl
+  - cds
+  url: https://recordshowsofamerica.com/
+  series_id: jacksonville-record-cd-festival
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Ramada Hotel & Conference Center
+  address: Hartley Rd
+  organizer: thatCDguy
+  admission: Free
+  table_count: 65
+  source_url: https://recordshowsofamerica.com/
+  zip: '32202'
 - name: Fort Wayne Record Show
   start_date: '2027-03-14'
   end_date: '2027-03-14'
@@ -1081,6 +1257,22 @@
   admission: $5; early $15 at 9 AM; 10 AM-4 PM
   source: seed
   source_url: https://www.recordriots.com/cherry-hill-nj/
+- name: St. Louis Record Show
+  start_date: '2027-03-14'
+  end_date: '2027-03-14'
+  city: Saint Louis
+  state: MO
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: st-louis-czech-hall-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Czech Hall
+  address: 4690 Lansdowne Ave
+  source_url: https://recordshowsofamerica.com/
+  zip: '63112'
 - name: WPKN Music Mash 2027
   start_date: '2027-03-20'
   end_date: '2027-03-20'
@@ -1242,6 +1434,24 @@
   event_type: show
   organizer: Record Riots
   zip: '23218'
+- name: Ann Arbor Monster Record & CD Show
+  start_date: '2027-04-11'
+  end_date: '2027-04-11'
+  city: Ann Arbor
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-ann-arbor
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Weber's Inn
+  address: 3050 Jackson Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48103'
 - name: Record Rager
   start_date: '2027-04-17'
   end_date: '2027-04-17'
@@ -1278,6 +1488,39 @@
   source: seed
   source_url: https://www.recordriots.com/newtown-ct/
   zip: '06470'
+- name: Kalamazoo Record & CD Show
+  start_date: '2027-04-18'
+  end_date: '2027-04-18'
+  city: Kalamazoo
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-kalamazoo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Kalamazoo County Fairgrounds Expo Center
+  address: 2900 Lake St
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '49005'
+- name: Warren Record Show
+  start_date: '2027-04-25'
+  end_date: '2027-04-25'
+  city: Warren
+  state: MI
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: warren-elks-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Macomb Elks Club
+  source_url: https://recordshowsofamerica.com/
+  zip: '48090'
 - name: The South Street Record Riot (Spring Fest)
   start_date: '2027-05-01'
   end_date: '2027-05-01'
@@ -1314,6 +1557,42 @@
   venue: Eastern Market
   organizer: Detroit Vinylfest
   zip: '48208'
+- name: St. Louis Record Show
+  start_date: '2027-05-02'
+  end_date: '2027-05-02'
+  city: Saint Louis
+  state: MO
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: st-louis-czech-hall-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Czech Hall
+  address: 4690 Lansdowne Ave
+  source_url: https://recordshowsofamerica.com/
+  zip: '63112'
+- name: Jacksonville Record & CD Festival
+  start_date: '2027-05-08'
+  end_date: '2027-05-08'
+  city: Jacksonville
+  state: FL
+  categories:
+  - vinyl
+  - cds
+  url: https://recordshowsofamerica.com/
+  series_id: jacksonville-record-cd-festival
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Ramada Hotel & Conference Center
+  address: Hartley Rd
+  organizer: thatCDguy
+  admission: Free
+  table_count: 65
+  source_url: https://recordshowsofamerica.com/
+  zip: '32202'
 - name: Glass City Record Show
   start_date: '2027-05-16'
   end_date: '2027-05-16'
@@ -1351,6 +1630,42 @@
   admission: Free; 10 AM-5 PM
   source: seed
   source_url: https://www.recordriots.com/red-bank-nj/
+- name: Livonia Record & CD Show
+  start_date: '2027-05-16'
+  end_date: '2027-05-16'
+  city: Livonia
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-livonia
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Monaghan Banquet Center
+  address: 19801 Farmington Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48151'
+- name: Lansing Record & CD Show
+  start_date: '2027-05-22'
+  end_date: '2027-05-22'
+  city: Okemos
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-lansing
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Okemos Event Center
+  address: 2187 University Park Dr
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48864'
 - name: Analog Fest (Music Expos)
   start_date: '2027-05-23'
   end_date: '2027-05-23'
@@ -1476,6 +1791,55 @@
   address: 401 Wingrove St
   zip: '37203'
   admission: $20 early admission Friday (good 2 days); $5 general Saturday only
+- name: Greenwood Record Show
+  start_date: '2027-07-10'
+  end_date: '2027-07-10'
+  city: Greenwood
+  state: IN
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: greenwood-vfw-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: VFW 1842
+  source_url: https://recordshowsofamerica.com/
+  zip: '46142'
+- name: St. Louis Record Show
+  start_date: '2027-07-11'
+  end_date: '2027-07-11'
+  city: Saint Louis
+  state: MO
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: st-louis-czech-hall-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Czech Hall
+  address: 4690 Lansdowne Ave
+  source_url: https://recordshowsofamerica.com/
+  zip: '63112'
+- name: Ann Arbor Monster Record & CD Show
+  start_date: '2027-07-18'
+  end_date: '2027-07-18'
+  city: Ann Arbor
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-ann-arbor
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Weber's Inn
+  address: 3050 Jackson Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48103'
 - name: Fort Wayne Record Show
   start_date: '2027-07-25'
   end_date: '2027-07-25'
@@ -1494,6 +1858,24 @@
   zip: '46818'
   admission: Early (9-10 a.m.) $5; general (10 a.m.-3 p.m.) free
   organizer: FTR Vinyl
+- name: Lansing Record & CD Show
+  start_date: '2027-07-31'
+  end_date: '2027-07-31'
+  city: Okemos
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-lansing
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Okemos Event Center
+  address: 2187 University Park Dr
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48864'
 - name: Glass City Record Show
   start_date: '2027-08-08'
   end_date: '2027-08-08'
@@ -1512,6 +1894,24 @@
   zip: '43614'
   admission: General admission $2
   organizer: FTR Vinyl
+- name: Kalamazoo Record & CD Show
+  start_date: '2027-08-15'
+  end_date: '2027-08-15'
+  city: Kalamazoo
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-kalamazoo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Kalamazoo County Fairgrounds Expo Center
+  address: 2900 Lake St
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '49005'
 - name: Record Rager
   start_date: '2027-08-28'
   end_date: '2027-08-28'
@@ -1548,6 +1948,55 @@
   admission: Free; 10 AM-5 PM
   source: seed
   source_url: https://www.recordriots.com/red-bank-nj/
+- name: Livonia Record & CD Show
+  start_date: '2027-09-12'
+  end_date: '2027-09-12'
+  city: Livonia
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-livonia
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Monaghan Banquet Center
+  address: 19801 Farmington Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48151'
+- name: St. Louis Record Show
+  start_date: '2027-09-12'
+  end_date: '2027-09-12'
+  city: Saint Louis
+  state: MO
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: st-louis-czech-hall-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Czech Hall
+  address: 4690 Lansdowne Ave
+  source_url: https://recordshowsofamerica.com/
+  zip: '63112'
+- name: Warren Record Show
+  start_date: '2027-09-19'
+  end_date: '2027-09-19'
+  city: Warren
+  state: MI
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: warren-elks-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Macomb Elks Club
+  source_url: https://recordshowsofamerica.com/
+  zip: '48090'
 - name: WFMU Record Fair
   start_date: '2027-10-01'
   end_date: '2027-10-03'
@@ -1648,6 +2097,24 @@
   admission: $5 cash; early bird $10 from 9am
   organizer: Music Expos
   zip: 03079
+- name: Ann Arbor Monster Record & CD Show
+  start_date: '2027-10-17'
+  end_date: '2027-10-17'
+  city: Ann Arbor
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-ann-arbor
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Weber's Inn
+  address: 3050 Jackson Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48103'
 - name: Fort Wayne Record Show
   start_date: '2027-10-24'
   end_date: '2027-10-24'
@@ -1718,6 +2185,55 @@
   zip: '43614'
   admission: General admission $2
   organizer: FTR Vinyl
+- name: St. Louis Record Show
+  start_date: '2027-11-07'
+  end_date: '2027-11-07'
+  city: Saint Louis
+  state: MO
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: st-louis-czech-hall-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: American Czech Hall
+  address: 4690 Lansdowne Ave
+  source_url: https://recordshowsofamerica.com/
+  zip: '63112'
+- name: Greenwood Record Show
+  start_date: '2027-11-13'
+  end_date: '2027-11-13'
+  city: Greenwood
+  state: IN
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: greenwood-vfw-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: VFW 1842
+  source_url: https://recordshowsofamerica.com/
+  zip: '46142'
+- name: Livonia Record & CD Show
+  start_date: '2027-11-14'
+  end_date: '2027-11-14'
+  city: Livonia
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-livonia
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Monaghan Banquet Center
+  address: 19801 Farmington Rd
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48151'
 - name: Richmond Record Riot
   start_date: '2027-11-20'
   end_date: '2027-11-20'
@@ -1733,6 +2249,24 @@
   event_type: show
   organizer: Record Riots
   zip: '23218'
+- name: Lansing Record & CD Show
+  start_date: '2027-11-20'
+  end_date: '2027-11-20'
+  city: Okemos
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-lansing
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Okemos Event Center
+  address: 2187 University Park Dr
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '48864'
 - name: The Howard County Record Riot
   start_date: '2027-11-27'
   end_date: '2027-11-27'
@@ -1751,3 +2285,36 @@
   zip: '21794'
   source: seed
   source_url: https://www.recordriots.com/howard-county-record-riot-md/
+- name: Warren Record Show
+  start_date: '2027-12-05'
+  end_date: '2027-12-05'
+  city: Warren
+  state: MI
+  categories:
+  - vinyl
+  url: https://recordshowsofamerica.com/
+  series_id: warren-elks-record-show
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Macomb Elks Club
+  source_url: https://recordshowsofamerica.com/
+  zip: '48090'
+- name: Kalamazoo Record & CD Show
+  start_date: '2027-12-12'
+  end_date: '2027-12-12'
+  city: Kalamazoo
+  state: MI
+  categories:
+  - vinyl
+  - cds
+  url: https://rerunrecords.com/record-shows/
+  series_id: rerun-kalamazoo
+  last_verified: '2026-12-04'
+  event_type: show
+  source: listing
+  venue: Kalamazoo County Fairgrounds Expo Center
+  address: 2900 Lake St
+  organizer: Rerun Records (Rod Branham)
+  source_url: https://rerunrecords.com/record-shows/
+  zip: '49005'

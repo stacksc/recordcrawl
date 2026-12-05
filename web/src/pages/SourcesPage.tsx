@@ -16,7 +16,7 @@ export function SourcesPage() {
     <div className="mx-auto max-w-3xl space-y-8">
       <header>
         <h1 className="text-3xl font-bold tracking-tight">Sources</h1>
-        <p className="mt-2 text-zinc-400">Every listing here was checked against the organizer's or auctioneer's own page, not copied from another calendar. Dates change, so each listing links back to its source: confirm before you go.</p>
+        <p className="mt-2 text-zinc-400">The sources below are organizer pages we confirmed listings on. A few listings are marked “Unconfirmed date”: the date comes from a listing site, not the organizer's own page. Dates change, so confirm before you go.</p>
       </header>
       <section>
         <h2 className="mb-3 text-lg font-semibold">Where our listings come from</h2>

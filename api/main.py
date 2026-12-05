@@ -63,6 +63,7 @@ class Show(BaseModel):
     admission: str | None; table_count: int | None; categories: list[str]
     organizer: str | None; url: str | None; series_id: str | None; last_verified: str | None
     distance_mi: float | None = None
+    source: str | None = None  # "listing" = date from a listing site, not yet seen on the organizer's page
 
 
 class Center(BaseModel):
@@ -192,7 +193,7 @@ def sources():
     from urllib.parse import urlparse
     by: dict[str, dict] = {}
     for r in all_shows():
-        if r.get("source") == "sample" or not r.get("url"):
+        if r.get("source") in ("sample", "listing") or not r.get("url"):
             continue
         host = urlparse(r["url"]).netloc.removeprefix("www.")
         e = by.setdefault(host, {"host": host, "url": r["url"], "names": Counter(), "count": 0, "auctions": 0, "verified": ""})

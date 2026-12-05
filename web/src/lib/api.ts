@@ -2,7 +2,7 @@ export interface Show {
   id: string; name: string; event_type: string; description: string | null; start_date: string; end_date: string; event_status: string;
   venue: string | null; address: string | null; city: string; state_abbrev: string; zip: string; lat: number; lon: number;
   admission: string | null; table_count: number | null; categories: string[]; organizer: string | null;
-  url: string | null; series_id: string | null; last_verified: string | null; distance_mi: number | null;
+  url: string | null; series_id: string | null; last_verified: string | null; distance_mi: number | null; source?: string | null;
 }
 export interface Center { label: string; lat: number; lon: number; kind: string }
 export interface SearchResults {
