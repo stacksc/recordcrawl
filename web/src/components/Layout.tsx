@@ -15,7 +15,7 @@ export function Layout() {
       <div className="border-b border-white/5 bg-black/30 text-xs">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-1.5">
           <a className="text-zinc-400 transition hover:text-white" href="https://collectandcrawl.cloud">← Collect &amp; Crawl home</a>
-          <a className="text-amber-300 transition hover:text-amber-200" href="https://collectandcrawl.cloud/collection.html">My collection</a>
+          <span className="flex gap-4"><a className="text-zinc-400 transition hover:text-white" href="https://collectandcrawl.cloud/feedback?from=recordcrawl.cloud">Feedback</a><a className="text-amber-300 transition hover:text-amber-200" href="https://collectandcrawl.cloud/collection.html">My collection</a></span>
         </div>
       </div>
       <header className="relative z-20">
