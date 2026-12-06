@@ -10,6 +10,7 @@ primary_region = 'ord'
   dockerfile = 'Dockerfile'
 
 [env]
+  HIT_SITE = "recordcrawl"
   SITE_URL = 'https://recordcrawl.cloud'
 
 [http_service]

@@ -356,6 +356,12 @@ def _count_visit(path: str, request: Request) -> None:
     ref_host = re.sub(r"^https?://([^/]+).*$", r"\1", ref) if ref else "-"
     ua = request.headers.get("user-agent", "").lower()
     bot = any(w in ua for w in ("bot", "crawl", "spider", "slurp", "preview", "fetch"))
+    if not bot:
+        try:
+            from api import hits
+            hits.record(request)
+        except Exception:
+            pass
     log.info("pageview path=%s ref=%s bot=%s", path if not path.startswith("/show/") else "/show/*", ref_host, "yes" if bot else "no")
 
 
