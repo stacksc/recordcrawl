@@ -18,6 +18,10 @@ SITE = os.getenv("HIT_SITE", "")
 HUB = os.getenv("HIT_HUB", "https://collectandcrawl.cloud")
 KEY = os.getenv("HIT_KEY", "")
 EVERY = 600
+SKIP = ("bot", "crawl", "spider", "slurp", "preview", "fetch", "monitor", "curl", "python", "wget", "http", "scan", "check",
+        "probe", "uptime", "pingdom", "headless", "phantom", "lighthouse", "java", "go-", "axios", "node", "libwww", "okhttp",
+        "facebookexternalhit", "twitter", "slack", "discord", "whatsapp", "telegram", "google", "bing", "yandex", "baidu",
+        "duckduck", "semrush", "ahrefs", "mj12", "petal", "censys", "shodan", "zgrab", "nmap", "masscan", "expanse")
 
 _lock = threading.Lock()
 _day = ""
@@ -37,7 +41,12 @@ def record(request) -> None:
         return
     ua = request.headers.get("user-agent", "")
     low = ua.lower()
-    if not ua or any(w in low for w in ("bot", "crawl", "spider", "slurp", "preview", "fetch", "monitor", "curl", "python")):
+    # Real people use a browser (Mozilla/...) and ask for a web page. Scripts, scanners, uptime checkers and previews do not.
+    if not ua.startswith("Mozilla/") or any(w in low for w in SKIP):
+        return
+    if "text/html" not in request.headers.get("accept", ""):
+        return
+    if request.headers.get("sec-fetch-mode", "navigate") != "navigate" or request.headers.get("purpose", "") == "prefetch":
         return
     ip = request.headers.get("fly-client-ip") or (request.client.host if request.client else "")
     with _lock:
