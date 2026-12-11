@@ -173,6 +173,16 @@ def run_search(near, zip_, lat, lon, state, city, radius, category, q, when, dat
 
 
 # ───────────── Public endpoints ─────────────
+@app.post("/api/b", include_in_schema=False, status_code=204)
+def screen_beacon(request: Request, w: int = 0, v: str = ""):
+    try:
+        from api import hits
+        hits.beacon(request, w, v)
+    except Exception:
+        pass
+    return Response(status_code=204)
+
+
 @app.get("/api/health")
 def health():
     return {"ok": True}
@@ -354,14 +364,12 @@ def _count_visit(path: str, request: Request) -> None:
     No IP address, cookie or user id is recorded. Read it with `fly logs`."""
     ref = request.headers.get("referer", "")
     ref_host = re.sub(r"^https?://([^/]+).*$", r"\1", ref) if ref else "-"
-    ua = request.headers.get("user-agent", "").lower()
-    bot = any(w in ua for w in ("bot", "crawl", "spider", "slurp", "preview", "fetch"))
-    if not bot:
-        try:
-            from api import hits
-            hits.record(request)
-        except Exception:
-            pass
+    try:
+        from api import hits
+        bot = not hits.is_human(request)
+        hits.record(request, path)
+    except Exception:
+        bot = False
     log.info("pageview path=%s ref=%s bot=%s", path if not path.startswith("/show/") else "/show/*", ref_host, "yes" if bot else "no")
 
 
@@ -378,13 +386,14 @@ def spa(full_path: str, request: Request):
     if "." in full_path.rsplit("/", 1)[-1]:  # a missing file (image, script...), not an app page
         raise HTTPException(404)
     path = "/" + full_path
-    _count_visit(path, request)
     if full_path in ("", "search", "sources"):
+        _count_visit(path, request)
         return _render_index(path)
     m = re.fullmatch(r"show/([a-z0-9-]+)", full_path)
     if m:
         for r in all_shows():
             if r["id"] == m.group(1):
+                _count_visit(path, request)
                 where = ", ".join(x for x in (r["city"], r["state_abbrev"]) if x)
                 return _render_index(path, f"{r['name']} · {where} | RecordCrawl",
                                      f"{EVENT_TYPES.get(r['event_type'], 'Show')}: {r['start_date']} to {r['end_date']} at {r['venue'] or where}.", ld=_event_ld(r))

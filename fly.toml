@@ -11,6 +11,7 @@ primary_region = 'ord'
 
 [env]
   HIT_SITE = "recordcrawl"
+  HIT_GEO = "1"
   SITE_URL = 'https://recordcrawl.cloud'
 
 [http_service]
