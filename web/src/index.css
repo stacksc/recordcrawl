@@ -17,7 +17,7 @@
   .card-hover { @apply transition duration-200 hover:-translate-y-px hover:border-rose-400/40 hover:bg-slate-900/80; }
   .input { @apply w-full rounded-lg border border-slate-700/60 bg-slate-900/60 px-3 py-2 text-zinc-100 text-sm placeholder:text-zinc-500 focus:border-rose-500 focus:ring-4 focus:ring-rose-500/15 focus:outline-none; }
   .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-rose-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-rose-400 disabled:opacity-50; }
-  .chip { @apply inline-flex items-center rounded-full border border-zinc-700 bg-zinc-800/60 px-2 py-0.5 text-xs text-zinc-300; }
+  .chip { @apply inline-flex items-center rounded-full border border-zinc-700 bg-zinc-800/60 px-2 py-0.5 text-sm text-zinc-300; }
 }
 .leaflet-container { background: #0b0f17; font-family: inherit; }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #18181b; color: #f4f4f5; }
@@ -49,7 +49,7 @@
 @keyframes glow { 50% { box-shadow: 0 0 26px 8px rgb(244 63 94 / 0.55); } }
 @media (prefers-reduced-motion: reduce) { .pin::before, .pin-hot::after, .clus, .clus::before { animation: none; } .pin::before { opacity: .5; } }
 .pin-center { display: block; width: 12px; height: 12px; margin: 2px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 0 3px rgb(56 189 248 / 0.25); }
-.clus { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; font-size: 12px; font-weight: 700; color: #1a0509;
+.clus { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; font-size: 14px; font-weight: 700; color: #1a0509;
   background: radial-gradient(circle at 35% 30%, #fb7185, #e11d48); border: 2px solid rgb(255 228 230 / 0.8); box-shadow: 0 0 18px 4px rgb(244 63 94 / 0.4); }
 .scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(244 63 94 / 0.35) transparent; }
 input, button, textarea { font: inherit; }

@@ -51,16 +51,16 @@ export function Meetups({ s }: { s: Show }) {
             <ul className="divide-y divide-white/5 text-sm" aria-label="People going">
               {info.people.map((p) => (
                 <li key={p.id} className="flex items-start justify-between gap-3 py-2">
-                  <span><b className="text-zinc-100">{p.name}</b>{p.note && <span className="text-zinc-400"> · {p.note}</span>}{p.trade && <span className="block text-xs text-amber-200">Trade: {p.trade}</span>}</span>
-                  {!p.mine && <button className="shrink-0 text-xs text-zinc-500 underline hover:text-zinc-300" onClick={() => { if (confirm("Report this entry? It's hidden after a few reports.")) acctCall("/api/meetups/report", "POST", { id: p.id }).then(() => setMsg("Reported. Thank you.")).catch(err); }}>Report</button>}
+                  <span><b className="text-zinc-100">{p.name}</b>{p.note && <span className="text-zinc-400"> · {p.note}</span>}{p.trade && <span className="block text-sm text-amber-200">Trade: {p.trade}</span>}</span>
+                  {!p.mine && <button className="shrink-0 text-sm text-zinc-500 underline hover:text-zinc-300" onClick={() => { if (confirm("Report this entry? It's hidden after a few reports.")) acctCall("/api/meetups/report", "POST", { id: p.id }).then(() => setMsg("Reported. Thank you.")).catch(err); }}>Report</button>}
                 </li>
               ))}
             </ul>
-          ) : <p className="text-xs text-zinc-500">Mark yourself as going to see who else is.</p>}
+          ) : <p className="text-sm text-zinc-500">Mark yourself as going to see who else is.</p>}
         </>
       )}
-      {msg && <p className="text-xs text-amber-200" role="status">{msg}</p>}
-      <p className="text-xs text-zinc-500">Anonymous names only. No messages, links or emails: find each other at the show. Meet in public and use your own judgment when trading. Entries disappear after the show.</p>
+      {msg && <p className="text-sm text-amber-200" role="status">{msg}</p>}
+      <p className="text-sm text-zinc-500">Anonymous names only. No messages, links or emails: find each other at the show. Meet in public and use your own judgment when trading. Entries disappear after the show.</p>
     </section>
   );
 }

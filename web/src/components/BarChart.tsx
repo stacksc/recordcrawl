@@ -13,11 +13,11 @@ export function BarChart({ rows, onPick, format = (n) => n.toLocaleString(), act
       {rows.map((r) => {
         const inner = (
           <>
-            <span className="w-28 shrink-0 truncate text-left text-xs text-zinc-300 sm:w-32">{r.label}</span>
+            <span className="w-28 shrink-0 truncate text-left text-sm text-zinc-300 sm:w-32">{r.label}</span>
             <span className="relative h-2.5 flex-1 overflow-hidden rounded-full bg-slate-800/80">
               <span className="bar absolute inset-y-0 left-0 rounded-full" style={{ width: grown ? `${(r.value / max) * 100}%` : 0 }} />
             </span>
-            <span className="w-12 shrink-0 text-right text-xs tabular-nums text-zinc-400">{format(r.value)}</span>
+            <span className="w-12 shrink-0 text-right text-sm tabular-nums text-zinc-400">{format(r.value)}</span>
           </>
         );
         return (

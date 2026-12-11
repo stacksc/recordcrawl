@@ -40,7 +40,7 @@ export function SourcesPage() {
               <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" className="flex min-w-0 items-center gap-1.5 text-rose-200 hover:underline">
                 <span className="truncate">{s.name}</span><ExternalLink size={12} className="shrink-0" />
               </a>
-              <span className="shrink-0 text-xs text-zinc-500">{s.host} · {s.listings} listing{s.listings === 1 ? "" : "s"}{s.last_verified ? ` · checked ${s.last_verified}` : ""}</span>
+              <span className="shrink-0 text-sm text-zinc-500">{s.host} · {s.listings} listing{s.listings === 1 ? "" : "s"}{s.last_verified ? ` · checked ${s.last_verified}` : ""}</span>
             </li>
           ))}
         </ul>

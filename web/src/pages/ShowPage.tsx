@@ -34,7 +34,7 @@ export function ShowPage() {
     <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
       <article className="space-y-4">
         <Link to="/search" className="text-sm text-rose-300 hover:underline">← All shows</Link>
-        {s.event_type === "auction" && <span className="rounded-full bg-cyan-500/20 px-2 py-0.5 text-xs font-medium text-cyan-200">Auction</span>}
+        {s.event_type === "auction" && <span className="rounded-full bg-cyan-500/20 px-2 py-0.5 text-sm font-medium text-cyan-200">Auction</span>}
         <div className="flex items-start justify-between gap-3"><h1 className="text-3xl font-bold tracking-tight">{s.name}</h1><StarButton s={s} /></div>
         <div><VisitButton s={s} /></div>
         {s.event_status !== "scheduled" && <p className="rounded bg-red-500/15 p-2 text-sm font-semibold uppercase text-red-300">{s.event_status}</p>}
@@ -57,9 +57,9 @@ export function ShowPage() {
         </div>
         {s.url && <a className="btn" href={s.url} target="_blank" rel="noopener noreferrer nofollow"><ExternalLink size={16} /> Organizer's page</a>}
         {s.source === "listing" && <p className="rounded-lg border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-amber-200">Unconfirmed date. This one comes from a listing site, not the organizer's own page. Check with the organizer before you go.</p>}
-        <p className="text-xs text-zinc-500">{s.last_verified ? `Last verified ${s.last_verified}.` : "Not yet verified."} Always confirm with the organizer.</p>
+        <p className="text-sm text-zinc-500">{s.last_verified ? `Last verified ${s.last_verified}.` : "Not yet verified."} Always confirm with the organizer.</p>
         <Meetups s={s} />
-        <p className="text-xs text-zinc-500"><a className="underline hover:text-zinc-300" href={`https://collectandcrawl.cloud/feedback?from=recordcrawl.cloud&show=${encodeURIComponent(s.id)}&name=${encodeURIComponent(s.name)}`}>Report a problem with this listing</a></p>
+        <p className="text-sm text-zinc-500"><a className="underline hover:text-zinc-300" href={`https://collectandcrawl.cloud/feedback?from=recordcrawl.cloud&show=${encodeURIComponent(s.id)}&name=${encodeURIComponent(s.name)}`}>Report a problem with this listing</a></p>
       </article>
       <MapView className="h-80 lg:h-[420px]" places={[s]} />
     </div>

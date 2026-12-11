@@ -65,7 +65,7 @@ export function Select({ value, onChange, options, name, label, searchable = fal
                 onMouseEnter={() => setActive(i)} onClick={() => pick(o)}
                 className={`flex cursor-pointer items-center justify-between gap-3 rounded-md px-3 py-1.5 text-sm ${i === active ? "bg-rose-500/20 text-white" : "text-zinc-300"}`}>
                 <span className="truncate">{o.label}</span>
-                <span className="flex items-center gap-2 text-xs text-zinc-500">
+                <span className="flex items-center gap-2 text-sm text-zinc-500">
                   {o.hint}{o.value === value && <Check size={14} className="text-rose-300" />}
                 </span>
               </li>

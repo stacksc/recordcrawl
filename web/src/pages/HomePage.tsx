@@ -44,7 +44,7 @@ export function HomePage() {
           <button className="btn whitespace-nowrap" type="submit"><Search size={16} /> Find shows</button>
         </form>
         <div className="mt-3"><LocateButton onLocated={(lat, lon) => nav(`/search?lat=${lat}&lon=${lon}&radius=100`)} /></div>
-        {stats.data && <p className="mt-3 text-xs text-zinc-500">{stats.data.upcoming.toLocaleString()} upcoming shows{stats.data.auctions > 0 ? " and auctions" : ""} in {stats.data.states} states</p>}
+        {stats.data && <p className="mt-3 text-sm text-zinc-500">{stats.data.upcoming.toLocaleString()} upcoming shows{stats.data.auctions > 0 ? " and auctions" : ""} in {stats.data.states} states</p>}
       </section>
       {applied && (
         <section aria-live="polite">
@@ -98,7 +98,7 @@ export function HomePage() {
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
             {states.data.filter((x) => x.count > 0).sort((a, b) => a.name.localeCompare(b.name)).map((x) => (
               <Link key={x.abbrev} to={`/search?state=${x.abbrev}`} className="card card-hover flex items-center justify-between px-3 py-2 text-sm">
-                <span className="truncate">{x.name}</span><span className="ml-2 text-xs tabular-nums text-rose-300">{x.count}</span>
+                <span className="truncate">{x.name}</span><span className="ml-2 text-sm tabular-nums text-rose-300">{x.count}</span>
               </Link>
             ))}
           </div>
