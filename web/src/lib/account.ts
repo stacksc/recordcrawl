@@ -7,6 +7,7 @@ export const SITE = "recordcrawl.cloud";
 const TK = "cc_token";
 const subs = new Set<() => void>();
 let stars: Set<string> | null = null;
+let visits: Set<string> | null = null;
 let prefs: { zip: string | null; radius: number | null } | null = null;
 
 const m = /#cc_token=([\w-]+)/.exec(location.hash);
@@ -21,7 +22,7 @@ const key = (id: string) => `${SITE}:${id}`.replace(/[^A-Za-z0-9._:-]/g, "-").sl
 
 export async function acctCall(path: string, method = "GET", body?: unknown) {
   const res = await fetch(HUB + path, { method, headers: { Authorization: `Bearer ${localStorage.getItem(TK)}`, ...(body ? { "Content-Type": "application/json" } : {}) }, body: body ? JSON.stringify(body) : undefined });
-  if (res.status === 401) { localStorage.removeItem(TK); stars = prefs = null; notify(); throw new Error("signed out"); }
+  if (res.status === 401) { localStorage.removeItem(TK); stars = prefs = visits = null; notify(); throw new Error("signed out"); }
   if (!res.ok) throw new Error(String(res.status));
   return res.json();
 }
@@ -33,6 +34,7 @@ async function load() {
   try {
     const [s, p] = await Promise.all([acctCall("/api/stars"), acctCall("/api/prefs")]);
     stars = new Set((s.stars as { key: string }[]).map((x) => x.key)); prefs = p;
+    try { const v = await acctCall("/api/visits"); visits = new Set((v.visits as { key: string }[]).map((x) => x.key)); } catch { visits = new Set(); }
   } catch { /* offline or signed out: carry on without an account */ }
   loading = false; notify();
 }
@@ -44,6 +46,18 @@ export function useAccount() {
     connected: hasToken(),
     prefs,
     isStarred: (id: string) => !!stars?.has(key(id)),
+    visitsReady: visits !== null,
+    isVisited: (id: string) => !!visits?.has(key(id)),
+    /** "I went here": add this show to My crawls on the hub, or take it off again. Notes and rating are edited there. */
+    async toggleVisit(s: Show) {
+      if (!visits) return;
+      const k = key(s.id), on = visits.has(k);
+      on ? visits.delete(k) : visits.add(k); notify();
+      try {
+        if (on) await acctCall(`/api/visits/${encodeURIComponent(k)}`, "DELETE");
+        else await acctCall(`/api/visits/${encodeURIComponent(k)}`, "PUT", { site: SITE, name: s.name, place: `${s.city}, ${s.state_abbrev}`, url: `https://${SITE}/show/${s.id}`, lat: s.lat, lon: s.lon });
+      } catch { on ? visits.add(k) : visits.delete(k); notify(); }
+    },
     async toggleStar(s: Show) {
       if (!stars) return;
       const k = key(s.id), on = stars.has(k);
